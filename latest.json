@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.23",
+  "version": "0.1.0-alpha.24",
   "published": "2026-12-06",
-  "notes": "Five new monster types.",
+  "notes": "Rebalanced difficulty curve (harder, straighter), fewer drops, no XP three levels above an area.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.23/ashen-depths-0.1.0-alpha.23-linux-aarch64.tar.gz",
-      "sha256": "b0f07d3114044cd6d32a256d8f53a4f419a11ed905355d4aa5ce78d4785d0e5f",
-      "size": 2262163
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.24/ashen-depths-0.1.0-alpha.24-linux-aarch64.tar.gz",
+      "sha256": "e8bff603540dc09bce934cda23eb86015fb9a2a41d09144e512115bbc9aeca36",
+      "size": 2264415
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.23/ashen-depths-0.1.0-alpha.23-linux-x86_64.tar.gz",
-      "sha256": "204fbeff4e7fe5124860743d941148ecaecb536355538a6e4dc99104da7feb35",
-      "size": 2478573
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.24/ashen-depths-0.1.0-alpha.24-linux-x86_64.tar.gz",
+      "sha256": "65f2f4ac821265339bb8ddf014f6d64a07efad511e0d79ebb91244596322d86b",
+      "size": 2479565
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.23/ashen-depths-0.1.0-alpha.23-macos-universal.zip",
-      "sha256": "c7273ebeef6946658c0a9b50c7d697cc1350f59680ed68e0b8a73f958fc46e69",
-      "size": 4495856
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.24/ashen-depths-0.1.0-alpha.24-macos-universal.zip",
+      "sha256": "f7fbef9e0b3d0b32158e3ba2c86111cb8c94a670705955956a5866b44b061b02",
+      "size": 4495866
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.23/ashen-depths-0.1.0-alpha.23-windows-x86_64.zip",
-      "sha256": "c35ae33174bda0fb406b6c096362584f6d95f73f134277f83c1e29ff59d47b9b",
-      "size": 2230980
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.24/ashen-depths-0.1.0-alpha.24-windows-x86_64.zip",
+      "sha256": "9738bc21a3310b91eea25b0c1850f097d72c45d645e255d0edf9674bfd866b7d",
+      "size": 2231009
     }
   }
 }
