@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.35",
+  "version": "0.1.0-alpha.36",
   "published": "2026-12-06",
-  "notes": "Q opens the quest journal. Potions are now keys 1 and 2 (LB/RB on a gamepad). Controls screen updated.",
+  "notes": "Quest giver: talk to the Chronicler in Ashfall to take each chapter's quest (a scrollable box near the top of the screen; scroll with up/down or the mouse wheel). The chapter's dungeon stays sealed until you take it. Journal lists the quests you have taken. Fixed the 'points to spend' hint overlapping the gold line.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.35/ashen-depths-0.1.0-alpha.35-linux-aarch64.tar.gz",
-      "sha256": "19438fb43f409db42182b8fe0e0e71aca183faf128f70217ef728bfe8c525161",
-      "size": 2357122
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.36/ashen-depths-0.1.0-alpha.36-linux-aarch64.tar.gz",
+      "sha256": "b2550f8a0f165f0c9dd0c8ddba84ee52667d997461b9ca585d5b74488db04808",
+      "size": 2366521
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.35/ashen-depths-0.1.0-alpha.35-linux-x86_64.tar.gz",
-      "sha256": "d5bf8aa4868af3cf604dc96dd50b3f4534f5cf1b0a316df9c1080eea75d28496",
-      "size": 2580861
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.36/ashen-depths-0.1.0-alpha.36-linux-x86_64.tar.gz",
+      "sha256": "f86d5cea98758c1402586f3eac3a39f3cc45c61e6437170dcaed7050cd596197",
+      "size": 2592389
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.35/ashen-depths-0.1.0-alpha.35-macos-universal.zip",
-      "sha256": "4cea0ec8e4b5a34e7f30af6b8362bf1d88755495648d02f88b7a41575b68d7cc",
-      "size": 4657377
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.36/ashen-depths-0.1.0-alpha.36-macos-universal.zip",
+      "sha256": "72b1e890183fd400674b051f46b5a6bf35b33b9de0c27f19a1bf48d4d736cf60",
+      "size": 4672135
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.35/ashen-depths-0.1.0-alpha.35-windows-x86_64.zip",
-      "sha256": "04a44cf8d717ec7af95cc9dbb91e9cdfe02a8490d73e129ea7a2a9c55210e22d",
-      "size": 2314087
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.36/ashen-depths-0.1.0-alpha.36-windows-x86_64.zip",
+      "sha256": "45a49573fa142664bd74b6c35013568fdcd1ac59dbf0f6894ff960f4a4c64e6f",
+      "size": 2321361
     }
   }
 }
