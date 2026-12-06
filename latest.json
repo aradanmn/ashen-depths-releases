@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.13",
+  "version": "0.1.0-alpha.14",
   "published": "2026-12-06",
-  "notes": "Animated title scene, new title and open-country music, moor ground and rock art.",
+  "notes": "Waypoints for fast travel between Ashfall and the open areas.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.13/ashen-depths-0.1.0-alpha.13-linux-aarch64.tar.gz",
-      "sha256": "9a397de26561ba2ec7fe72d1c2dc74b4e109291b989133da98147d4e5505a54d",
-      "size": 2232156
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.14/ashen-depths-0.1.0-alpha.14-linux-aarch64.tar.gz",
+      "sha256": "0b40f05e093afae3fc37f6d28003443ab77a65249537312d1a6b7e16ba640337",
+      "size": 2234602
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.13/ashen-depths-0.1.0-alpha.13-linux-x86_64.tar.gz",
-      "sha256": "599f7c9dbb26d3727b915dd2805d4a1951b086fa7b54673acffe837768c2ec1c",
-      "size": 2410452
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.14/ashen-depths-0.1.0-alpha.14-linux-x86_64.tar.gz",
+      "sha256": "6b0635998b9ded29709d8cb9b580e216723b972335b843290a938d342c993229",
+      "size": 2415074
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.13/ashen-depths-0.1.0-alpha.13-macos-universal.zip",
-      "sha256": "6502b689efd74a987801c086a09b0e91198e7f42d53e58ec9a3487d14083cff8",
-      "size": 4443141
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.14/ashen-depths-0.1.0-alpha.14-macos-universal.zip",
+      "sha256": "468c6d6bb321df2e7463c795b11fa8a834b7881e66d29b1181ddb430818dce32",
+      "size": 4451702
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.13/ashen-depths-0.1.0-alpha.13-windows-x86_64.zip",
-      "sha256": "6f8d401d6a022959ae8ac9c45e5b3aee79342bea465257cefd74a06f97532b52",
-      "size": 2202322
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.14/ashen-depths-0.1.0-alpha.14-windows-x86_64.zip",
+      "sha256": "cdc43927cc26a099cabee8106b126138d5f64bee16be683a62a482ea5e2aeb37",
+      "size": 2206112
     }
   }
 }
