@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.28",
+  "version": "0.1.0-alpha.29",
   "published": "2026-12-06",
-  "notes": "Hero looks (man or woman), cape from behind, gates you walk through.",
+  "notes": "Ashfall gate draw-order fix.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.28/ashen-depths-0.1.0-alpha.28-linux-aarch64.tar.gz",
-      "sha256": "a3312592ae0edacc8ebbe1a5f4ffa7c7f5a193d57bd63ed480fd13ccf86dffb5",
-      "size": 2304746
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.29/ashen-depths-0.1.0-alpha.29-linux-aarch64.tar.gz",
+      "sha256": "a1268e6ac996b90df9aa21b557e7e492f4b682e82db73676bca05be32460267b",
+      "size": 2305028
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.28/ashen-depths-0.1.0-alpha.28-linux-x86_64.tar.gz",
-      "sha256": "fbce44ec006de02cfbf837b122d9f99b57956eaf7582f74d597bcab6fe26f9ca",
-      "size": 2520673
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.29/ashen-depths-0.1.0-alpha.29-linux-x86_64.tar.gz",
+      "sha256": "e6601097f5f2f153b342a185232c60fc5ade65607cb0a805fc319de3b30e569c",
+      "size": 2520153
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.28/ashen-depths-0.1.0-alpha.28-macos-universal.zip",
-      "sha256": "70703c0998a0c17fa1ee450cc5cdbc569ade8f63a92a601dcb92f39859a48db8",
-      "size": 4557823
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.29/ashen-depths-0.1.0-alpha.29-macos-universal.zip",
+      "sha256": "1e9a42db19716b0e01a1d50e0773ecea3956884b287f3e5f7ce95bad2c78d5ce",
+      "size": 4558614
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.28/ashen-depths-0.1.0-alpha.28-windows-x86_64.zip",
-      "sha256": "cc9b9c9540a98b151fe6f7b34526f0579332ae7bfd17dfdab3fbd50c41db58a3",
-      "size": 2262708
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.29/ashen-depths-0.1.0-alpha.29-windows-x86_64.zip",
+      "sha256": "a1794cc2285aacdaa7c82e505e39910e1a8d6f3e4bd28103db7e14ec0e797d3f",
+      "size": 2262621
     }
   }
 }
