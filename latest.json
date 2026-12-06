@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.9",
+  "version": "0.1.0-alpha.10",
   "published": "2026-12-06",
-  "notes": "Restart test build.",
+  "notes": "Update check now holds the title screen briefly and shows its progress; fixes the invisible update bar.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.9/ashen-depths-0.1.0-alpha.9-linux-aarch64.tar.gz",
-      "sha256": "33eebb281109a3e0c2c28f0280d0b43a94e8c7cc817774e5c1d0f70e0f02d0f4",
-      "size": 2175722
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.10/ashen-depths-0.1.0-alpha.10-linux-aarch64.tar.gz",
+      "sha256": "fd8e14125c8351602101c1a5ebcb44bac9a93eaa4964361a36c7dd620e704480",
+      "size": 2176841
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.9/ashen-depths-0.1.0-alpha.9-linux-x86_64.tar.gz",
-      "sha256": "e3ef08f888197f8896eb4b5fe76436410da1316721699c25f6daa98064e1ec7a",
-      "size": 2355542
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.10/ashen-depths-0.1.0-alpha.10-linux-x86_64.tar.gz",
+      "sha256": "80fbde11320e1d1758c1f206bc509e7aceb58b19e71470f67bde9537d95a26a0",
+      "size": 2356945
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.9/ashen-depths-0.1.0-alpha.9-macos-universal.zip",
-      "sha256": "1f86e8455e9ab7733ac1fbb0f2bcb750a0813cd97fa0dc17e0a4b5dd8ff65265",
-      "size": 4349423
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.10/ashen-depths-0.1.0-alpha.10-macos-universal.zip",
+      "sha256": "865895be6385ed64a1a5c280a94bf7a8ffc8f8219b8d78ca6aeea4d628567875",
+      "size": 4351437
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.9/ashen-depths-0.1.0-alpha.9-windows-x86_64.zip",
-      "sha256": "03f2ba9e1f4ee045037957c72d123c5b14585f17facd0906c37d133a7d5dfcf2",
-      "size": 2152733
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.10/ashen-depths-0.1.0-alpha.10-windows-x86_64.zip",
+      "sha256": "973b780bbe297b5bd3b2e9ae7f9bf2f177625b94bb57cb320c15058b438eb8dd",
+      "size": 2153602
     }
   }
 }
