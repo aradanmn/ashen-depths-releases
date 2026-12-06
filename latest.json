@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.21",
+  "version": "0.1.0-alpha.22",
   "published": "2026-12-06",
-  "notes": "Waypoints land right beside the pad.",
+  "notes": "Connected overworld with side dungeons, gates in the wall, respawning monsters that stop being worth farming, stronger attribute points, fog hides scenery.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.21/ashen-depths-0.1.0-alpha.21-linux-aarch64.tar.gz",
-      "sha256": "79d709fd05dd8d6d8b36c1718de5a7947f11022752f1a2b3ce054738419dc9dc",
-      "size": 2253909
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.22/ashen-depths-0.1.0-alpha.22-linux-aarch64.tar.gz",
+      "sha256": "32f3a162d5e39e9b8cefd27e46538d0abc6000fccad927e61ac18abe67477719",
+      "size": 2262008
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.21/ashen-depths-0.1.0-alpha.21-linux-x86_64.tar.gz",
-      "sha256": "f311308eaa4c4d8857cfdf60c18645e1cfc284977cc1c561e12fb6ba995e790d",
-      "size": 2467152
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.22/ashen-depths-0.1.0-alpha.22-linux-x86_64.tar.gz",
+      "sha256": "d00328a60c12aaea9429452ea3a163ecc5863c4e548125d69fe82e1a2cb65f2b",
+      "size": 2476623
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.21/ashen-depths-0.1.0-alpha.21-macos-universal.zip",
-      "sha256": "16ef41a9e0b25a77090204ec2c1db7bc8f592020333fdb6d5899424a62f0b3ea",
-      "size": 4487954
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.22/ashen-depths-0.1.0-alpha.22-macos-universal.zip",
+      "sha256": "52c633e57ac5c2b54c2a19019ef7f06ed365a0b01791eaedaca8f8f18ebddaf9",
+      "size": 4495566
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.21/ashen-depths-0.1.0-alpha.21-windows-x86_64.zip",
-      "sha256": "ef5e42e04de111117d743bfb490d18f550b5356c3c09b395928edcebe45baed0",
-      "size": 2225890
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.22/ashen-depths-0.1.0-alpha.22-windows-x86_64.zip",
+      "sha256": "9b2ef527d1b64cda9ee8f875f846760132751b0fac934039b09e37b7aa0efa7d",
+      "size": 2230192
     }
   }
 }
