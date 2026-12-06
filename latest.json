@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.18",
+  "version": "0.1.0-alpha.19",
   "published": "2026-12-06",
-  "notes": "Stairs redrawn: walled flight going up, rimmed pit with steps going down.",
+  "notes": "Stairs now match the dungeon floor and walls they sit on.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.18/ashen-depths-0.1.0-alpha.18-linux-aarch64.tar.gz",
-      "sha256": "7272d481dd13214c7575aafa518364ece58ca34ebfa4fe29f0331173a9ffd9a8",
-      "size": 2253672
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.19/ashen-depths-0.1.0-alpha.19-linux-aarch64.tar.gz",
+      "sha256": "f92723135bccad8354deadbb715afd29e58594b77f1cc0e7a048ff011054f25b",
+      "size": 2253286
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.18/ashen-depths-0.1.0-alpha.18-linux-x86_64.tar.gz",
-      "sha256": "055c7e74b46d62c868bf759a93b5e33aebad8974e912a563b03b5d863a4057e9",
-      "size": 2467552
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.19/ashen-depths-0.1.0-alpha.19-linux-x86_64.tar.gz",
+      "sha256": "c3b94ffa506b67d94f0226cea2cf72e98f5dc5ca17e0b3e19c25df2454776978",
+      "size": 2466397
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.18/ashen-depths-0.1.0-alpha.18-macos-universal.zip",
-      "sha256": "11ecd3fa18be96868d749ae05e3958dfe6e2009b5288c3f7348e8a20b309c1be",
-      "size": 4489275
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.19/ashen-depths-0.1.0-alpha.19-macos-universal.zip",
+      "sha256": "226a001160abb1eb1e8e28c200c43eabbaa74afa6045dd6f96bc95b3b041eae9",
+      "size": 4487660
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.18/ashen-depths-0.1.0-alpha.18-windows-x86_64.zip",
-      "sha256": "55b1308b95fb55b77edac8333158e568439e0b5d1b18594f481bc3fc0d138e8e",
-      "size": 2227090
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.19/ashen-depths-0.1.0-alpha.19-windows-x86_64.zip",
+      "sha256": "9cbbc263b7bb8ad6c2d0df4d3f17181d2e9a7eeb5ef17745f3d7518e12a179d0",
+      "size": 2225836
     }
   }
 }
