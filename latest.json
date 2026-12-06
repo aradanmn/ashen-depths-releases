@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "version": "0.1.0-alpha.3",
+  "published": "2026-12-06",
+  "notes": "First build with auto-update.",
+  "assets": {
+    "linux-aarch64": {
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.3/ashen-depths-0.1.0-alpha.3-linux-aarch64.tar.gz",
+      "sha256": "758d50cf85a16f66517eb806f6a028b2d8a2069e530b230d0d626cdf4ac53b7d",
+      "size": 2167786
+    },
+    "linux-x86_64": {
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.3/ashen-depths-0.1.0-alpha.3-linux-x86_64.tar.gz",
+      "sha256": "20b7c5a21998c81d9885ac03576b0c502319515e2f56afb8c533a4fcfd20da21",
+      "size": 2346868
+    },
+    "macos-universal": {
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.3/ashen-depths-0.1.0-alpha.3-macos-universal.zip",
+      "sha256": "3399d06958ec6d527087aa401d5d05ec688f914e2c4610e3265f5d0f5af6f5a0",
+      "size": 4343189
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.3/ashen-depths-0.1.0-alpha.3-windows-x86_64.zip",
+      "sha256": "14ecf96e14f76db52faf70cfd91d59e1e0e3e114db5de9103334a60e2842c717",
+      "size": 2150991
+    }
+  }
+}
