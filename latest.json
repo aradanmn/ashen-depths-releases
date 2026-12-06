@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.34",
+  "version": "0.1.0-alpha.35",
   "published": "2026-12-06",
-  "notes": "More enemies and new kinds (bandits, slingers, grave robbers, spectres, plague bearers, grave hulks), mixed packs, less XP per kill, walking 20% faster. Quest journal (J, D-pad up, or Pause menu). Areas stay as you left them for the session. Side dungeons are real buildings with names and descriptions (mill with a stream and 3D wheel, barrow, drowned chapel, bone pit). Entrances and exits marked on the maps with a legend. Structures are run down: moss, vines, holes and cracks.",
+  "notes": "Q opens the quest journal. Potions are now keys 1 and 2 (LB/RB on a gamepad). Controls screen updated.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.34/ashen-depths-0.1.0-alpha.34-linux-aarch64.tar.gz",
-      "sha256": "eb01d9c354858e3061f85191215dde3a7d15040b1f2c2ca7aedad890af25ca84",
-      "size": 2355637
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.35/ashen-depths-0.1.0-alpha.35-linux-aarch64.tar.gz",
+      "sha256": "19438fb43f409db42182b8fe0e0e71aca183faf128f70217ef728bfe8c525161",
+      "size": 2357122
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.34/ashen-depths-0.1.0-alpha.34-linux-x86_64.tar.gz",
-      "sha256": "47f12dd4bbb41d72c3cda8ca92f7c442b233eb5a1bbf6fa856f9955ce1056cce",
-      "size": 2580461
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.35/ashen-depths-0.1.0-alpha.35-linux-x86_64.tar.gz",
+      "sha256": "d5bf8aa4868af3cf604dc96dd50b3f4534f5cf1b0a316df9c1080eea75d28496",
+      "size": 2580861
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.34/ashen-depths-0.1.0-alpha.34-macos-universal.zip",
-      "sha256": "b596bb931cd2dcce2e4ee647174c45ffd63486838dcf8ccdc82662ac406f3816",
-      "size": 4657233
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.35/ashen-depths-0.1.0-alpha.35-macos-universal.zip",
+      "sha256": "4cea0ec8e4b5a34e7f30af6b8362bf1d88755495648d02f88b7a41575b68d7cc",
+      "size": 4657377
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.34/ashen-depths-0.1.0-alpha.34-windows-x86_64.zip",
-      "sha256": "bf0dd446243ec4e83c3346f69f05f1e8e60aa028b0ec3032e2b85f48b1c24a46",
-      "size": 2313947
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.35/ashen-depths-0.1.0-alpha.35-windows-x86_64.zip",
+      "sha256": "04a44cf8d717ec7af95cc9dbb91e9cdfe02a8490d73e129ea7a2a9c55210e22d",
+      "size": 2314087
     }
   }
 }
