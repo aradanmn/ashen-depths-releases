@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.37",
+  "version": "0.1.0-alpha.38",
   "published": "2026-12-06",
-  "notes": "A pulsing '+' badge beside the bar shows when you have attribute or skill points to spend (with the count and the key that opens the sheet).",
+  "notes": "Torches and other fixed lights now shine on ground you have already seen, even when you are far from them. Your sight starts shorter (8 tiles) and grows a little with each level.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.37/ashen-depths-0.1.0-alpha.37-linux-aarch64.tar.gz",
-      "sha256": "ae86a7d225060f03e03f8daf66b0cb08880c3b5dc76fba40a604ba01083e7d7d",
-      "size": 2365100
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.38/ashen-depths-0.1.0-alpha.38-linux-aarch64.tar.gz",
+      "sha256": "6fde0dcfa4a070f53a459c0a98d4b12271d64e648286baa054693fc638866748",
+      "size": 2366387
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.37/ashen-depths-0.1.0-alpha.37-linux-x86_64.tar.gz",
-      "sha256": "29edc6315c60d0161eec26496e2931ff371aca120b47daef93d5632c7a25e9f7",
-      "size": 2593156
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.38/ashen-depths-0.1.0-alpha.38-linux-x86_64.tar.gz",
+      "sha256": "debec1fece6ec5074d3944867b352d991526ac5573b8d3d5682cc616a83beaad",
+      "size": 2593975
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.37/ashen-depths-0.1.0-alpha.37-macos-universal.zip",
-      "sha256": "a93b4086478025dd9a66a1271146628d7f8b3c4a1ae8937bb85ebf9a2ad571b0",
-      "size": 4673511
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.38/ashen-depths-0.1.0-alpha.38-macos-universal.zip",
+      "sha256": "d172535fd7aee26aab288ce4e7afbcec1e20986d22d9af4892b96a6da8fdeca5",
+      "size": 4674233
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.37/ashen-depths-0.1.0-alpha.37-windows-x86_64.zip",
-      "sha256": "399feded7deb711103e02ce63bd967010d62e5f41353d633962db7bd314e19ab",
-      "size": 2322140
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.38/ashen-depths-0.1.0-alpha.38-windows-x86_64.zip",
+      "sha256": "a8e1d025e9d6fd94155b1d8026a268a44198014affa3d13f2245777054eb6903",
+      "size": 2322614
     }
   }
 }
