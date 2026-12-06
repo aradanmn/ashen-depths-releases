@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.10",
+  "version": "0.1.0-alpha.11",
   "published": "2026-12-06",
-  "notes": "Update check now holds the title screen briefly and shows its progress; fixes the invisible update bar.",
+  "notes": "Hero classes: pick Warden or Pyrebinder on New Game, spend attribute and skill points on the character screen (C / R3).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.10/ashen-depths-0.1.0-alpha.10-linux-aarch64.tar.gz",
-      "sha256": "fd8e14125c8351602101c1a5ebcb44bac9a93eaa4964361a36c7dd620e704480",
-      "size": 2176841
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.11/ashen-depths-0.1.0-alpha.11-linux-aarch64.tar.gz",
+      "sha256": "ea0c720179b5beb97ef235a7624c7cd4cd2bb3237b39166e489b994d7832c1c5",
+      "size": 2197155
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.10/ashen-depths-0.1.0-alpha.10-linux-x86_64.tar.gz",
-      "sha256": "80fbde11320e1d1758c1f206bc509e7aceb58b19e71470f67bde9537d95a26a0",
-      "size": 2356945
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.11/ashen-depths-0.1.0-alpha.11-linux-x86_64.tar.gz",
+      "sha256": "91a096a7eddc8c373b3791c13528e18eeecc7b178896e16ef3055c28e5ec396b",
+      "size": 2376141
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.10/ashen-depths-0.1.0-alpha.10-macos-universal.zip",
-      "sha256": "865895be6385ed64a1a5c280a94bf7a8ffc8f8219b8d78ca6aeea4d628567875",
-      "size": 4351437
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.11/ashen-depths-0.1.0-alpha.11-macos-universal.zip",
+      "sha256": "d4c41594235a151a765c9ca0dc554904cebf9adc7bec974b032a02032aed41c5",
+      "size": 4387253
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.10/ashen-depths-0.1.0-alpha.10-windows-x86_64.zip",
-      "sha256": "973b780bbe297b5bd3b2e9ae7f9bf2f177625b94bb57cb320c15058b438eb8dd",
-      "size": 2153602
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.11/ashen-depths-0.1.0-alpha.11-windows-x86_64.zip",
+      "sha256": "bf8334ebad6e5c2853c6b51124d61982b1eb765b66b542d87706b7f06e97ba4a",
+      "size": 2172591
     }
   }
 }
