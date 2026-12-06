@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.25",
+  "version": "0.1.0-alpha.26",
   "published": "2026-12-06",
-  "notes": "Darker overworld, dusk-dark trees.",
+  "notes": "Hotfix: entering the first side dungeon crashed. Also: dungeons now have 1-4 floors.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.25/ashen-depths-0.1.0-alpha.25-linux-aarch64.tar.gz",
-      "sha256": "764f1b8a7fba86174dde54146493a969f2b8ac85c597bdaee48042c1d4fd88df",
-      "size": 2263896
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.26/ashen-depths-0.1.0-alpha.26-linux-aarch64.tar.gz",
+      "sha256": "516b165fa4e07d8b5415f81a013d0afd2754564da56195a6166fa4460affadef",
+      "size": 2273411
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.25/ashen-depths-0.1.0-alpha.25-linux-x86_64.tar.gz",
-      "sha256": "0feabeae9038680a741289a97569e08aa30cae9acbdd39dd0f7a17eef4960c86",
-      "size": 2480123
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.26/ashen-depths-0.1.0-alpha.26-linux-x86_64.tar.gz",
+      "sha256": "4a0e84ce1974a3b78abe353ef81fc6244c0dd9410b14cc4f0c0c5dd3349f7361",
+      "size": 2492287
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.25/ashen-depths-0.1.0-alpha.25-macos-universal.zip",
-      "sha256": "524316bcf24d6db1435231aa2eaaa2aa9ffe2fc1bc3d8c0b149815fbb6887936",
-      "size": 4496835
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.26/ashen-depths-0.1.0-alpha.26-macos-universal.zip",
+      "sha256": "34328f6c9a285e425f31d239d83810973e19f7309f4a2b4213a5d27bd386d936",
+      "size": 4518248
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.25/ashen-depths-0.1.0-alpha.25-windows-x86_64.zip",
-      "sha256": "83aebda987a6bead7c6b2e07038ff233eabf3d73dd4e6d1f09e87960aa6d98b6",
-      "size": 2231426
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.26/ashen-depths-0.1.0-alpha.26-windows-x86_64.zip",
+      "sha256": "5c6c9c24c4626096bc567963a08fbfa679e8ff2e2ca995399ee331ff25aff3f3",
+      "size": 2242738
     }
   }
 }
