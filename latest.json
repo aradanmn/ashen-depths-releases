@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.15",
+  "version": "0.1.0-alpha.16",
   "published": "2026-12-06",
-  "notes": "Real entrances: caves, doorways, gates and stairwells instead of marks on the floor.",
+  "notes": "Wooden Ashfall gate; low triangular stairs.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.15/ashen-depths-0.1.0-alpha.15-linux-aarch64.tar.gz",
-      "sha256": "233cec4d6cff723fee011d22957f9890bdec9bb0c3798714d49cb96c9dd8fdf1",
-      "size": 2250561
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.16/ashen-depths-0.1.0-alpha.16-linux-aarch64.tar.gz",
+      "sha256": "f5a4aab407bc5ee32d851c81ce2ab07596a1c297e67816776588474e7d0fcc30",
+      "size": 2251090
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.15/ashen-depths-0.1.0-alpha.15-linux-x86_64.tar.gz",
-      "sha256": "e6a0033441ee4e173433c030c1433ac48a393a9d49a723f6a8cd43216e2c832c",
-      "size": 2460903
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.16/ashen-depths-0.1.0-alpha.16-linux-x86_64.tar.gz",
+      "sha256": "af71d2b7236968c0a1a718e0adab0a4082cbee8619dcf36af52ac5c9fd919358",
+      "size": 2460825
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.15/ashen-depths-0.1.0-alpha.15-macos-universal.zip",
-      "sha256": "59dcfa9bd59f5ddf5998d0fedf4fc85f7117055f803e1933ee5dafbb7b78fa59",
-      "size": 4482876
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.16/ashen-depths-0.1.0-alpha.16-macos-universal.zip",
+      "sha256": "5e9583984c4a982f078222ca61510a6cd8634f44a89735ed80da2d5a0daed911",
+      "size": 4481559
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.15/ashen-depths-0.1.0-alpha.15-windows-x86_64.zip",
-      "sha256": "79caabc08ddb808683e09e96b5c0bb143009ac6f67984628a8f1092f1a0e9823",
-      "size": 2223624
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.16/ashen-depths-0.1.0-alpha.16-windows-x86_64.zip",
+      "sha256": "b6a67271d3f4ae9a2e6a0ddbc466f874f0094d2a4ca127038e7c2c5b3d37f967",
+      "size": 2222462
     }
   }
 }
