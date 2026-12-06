@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.41",
+  "version": "0.1.0-alpha.42",
   "published": "2026-12-06",
-  "notes": "Fixes alpha.40, which shipped with two failing tests (real bugs: a statue could sit on a room's centre, and the test bot could stall against furniture). Crumbling walls now show missing stones instead of round holes. New dungeon bookshelves and weapon racks; objects keep company (a statue gets a brazier, a bookshelf an urn). The Hollow Mill stands on a full-length river with muddy banks and fords.",
+  "notes": "Wall decals no longer use black blotches: crumbling is now moss, vines and slightly darker missing stones on the wall faces only. (Under the hood: one table now describes every entrance - engine step E1.)",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.41/ashen-depths-0.1.0-alpha.41-linux-aarch64.tar.gz",
-      "sha256": "76e7e6f38e7eb5fc2479376bc95102218ef1a661b718635f6696966b7b1fe7f1",
-      "size": 2379869
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.42/ashen-depths-0.1.0-alpha.42-linux-aarch64.tar.gz",
+      "sha256": "1e0f4a6b37fe691f1d438898d77f105cb23bf5c6632dfa7ed10b13a7bbe7ed70",
+      "size": 2378895
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.41/ashen-depths-0.1.0-alpha.41-linux-x86_64.tar.gz",
-      "sha256": "1504b563cbb35929278646a6ecc7bc124bbcdb770ccc81be592a37eb99dacefb",
-      "size": 2612180
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.42/ashen-depths-0.1.0-alpha.42-linux-x86_64.tar.gz",
+      "sha256": "239bb8fffbbde82ac1ea585353d14081024426b1b3fd07da1cc33b9999eccb82",
+      "size": 2611149
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.41/ashen-depths-0.1.0-alpha.41-macos-universal.zip",
-      "sha256": "657cc68af5b69ac7db6f5653d87f67b9bed46ddb696819dbf0bd3f512180274e",
-      "size": 4700209
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.42/ashen-depths-0.1.0-alpha.42-macos-universal.zip",
+      "sha256": "c4203d3d79fb57dcca2e51eba2394b5c95751d888e18b99fe73651c0906157d6",
+      "size": 4699183
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.41/ashen-depths-0.1.0-alpha.41-windows-x86_64.zip",
-      "sha256": "7317fccda322532f853817590f776e532daaa620b80774746830803867eaf078",
-      "size": 2334986
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.42/ashen-depths-0.1.0-alpha.42-windows-x86_64.zip",
+      "sha256": "d9323514776afac013e31ce1432f99eaff99ea522edc958538179c17cd7d7e90",
+      "size": 2334910
     }
   }
 }
