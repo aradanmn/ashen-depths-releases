@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.39",
+  "version": "0.1.0-alpha.40",
   "published": "2026-12-06",
-  "notes": "Diablo-style movement: click or hold the left mouse to walk (arrow keys also work; WASD no longer moves). S opens the skills. Your sight now starts at 4 tiles and grows a little with each level; torches and other lights show the rest.",
+  "notes": "Far fewer blue and yellow drops (Act I now averages about 2 blue and 1 in 3 chapters a yellow), fewer potions, and a harder start. Dungeon walls and pillars are mossy, vine-covered and crumbling; floors have 8 looks (stains, moss, cracks, pebbles, inlays); new floor decals; new dungeon objects: urns, statues, sarcophagi, braziers (they light the room) and bone heaps.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.39/ashen-depths-0.1.0-alpha.39-linux-aarch64.tar.gz",
-      "sha256": "12b43996fcd6263a8f78416f117bc179735061e8535d42b7a2f51f47b0f64111",
-      "size": 2366694
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.40/ashen-depths-0.1.0-alpha.40-linux-aarch64.tar.gz",
+      "sha256": "aebff1585e27088ad8c65cee639fc5a5bcd665e26d3abb3fe963e424cc691a1e",
+      "size": 2376276
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.39/ashen-depths-0.1.0-alpha.39-linux-x86_64.tar.gz",
-      "sha256": "9eb7b9c17915bfa6207dd918b355fa339d671150bc902f6aafde27b1bf080022",
-      "size": 2593465
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.40/ashen-depths-0.1.0-alpha.40-linux-x86_64.tar.gz",
+      "sha256": "b0dbd703b07b0bd6a4d121b0db21459f654b48176ceabb73caabce4578b122ed",
+      "size": 2605276
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.39/ashen-depths-0.1.0-alpha.39-macos-universal.zip",
-      "sha256": "469a8d009ec1e500c6e590a37238efc446beb16f5fa1ad3b404a3ebf8de95e1b",
-      "size": 4674014
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.40/ashen-depths-0.1.0-alpha.40-macos-universal.zip",
+      "sha256": "dd3ce1fd023e6c0f12899d47f7ef4a3535dd22bdaca2dd56b7d288a350ffc173",
+      "size": 4694015
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.39/ashen-depths-0.1.0-alpha.39-windows-x86_64.zip",
-      "sha256": "5afc2d842fa6dc2e747b14ae63dd88d54d75785b657c1aa77882cd1183dc803e",
-      "size": 2322758
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.40/ashen-depths-0.1.0-alpha.40-windows-x86_64.zip",
+      "sha256": "5cdc59ff01b0a1c096771a35c5bf224078ca4f602832a24f63bd7fb94e419034",
+      "size": 2330872
     }
   }
 }
