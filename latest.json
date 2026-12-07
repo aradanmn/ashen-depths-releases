@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.66",
+  "version": "0.1.0-alpha.67",
   "published": "2026-12-07",
-  "notes": "The campfire is now one big fire: the three flames are merged into a single shape with joined cores and several tongues, so it reads as one fire.",
+  "notes": "Stairs up: seven steps climbing to exactly wall height (no tall slab), with the keyed landing on the top step.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.66/ashen-depths-0.1.0-alpha.66-linux-aarch64.tar.gz",
-      "sha256": "aa3c3ee221dc08ad42ee174c8ab35dc3cfe791645578c3c877d274f640ad2486",
-      "size": 7123187
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.67/ashen-depths-0.1.0-alpha.67-linux-aarch64.tar.gz",
+      "sha256": "9b0f11079d1f0bcea4c9eb422e0b7e259504223ce9af56f513a1a070d45527ca",
+      "size": 7123013
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.66/ashen-depths-0.1.0-alpha.66-linux-x86_64.tar.gz",
-      "sha256": "f2a702c6987e55706c843ea0bff56bac0eb295979f09d0b90950bb4e835cfec1",
-      "size": 7362205
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.67/ashen-depths-0.1.0-alpha.67-linux-x86_64.tar.gz",
+      "sha256": "225be6087d4b4e3104f3ff4eaf49eab5798917a5992a19340607b43efd864a10",
+      "size": 7362157
     }
   }
 }
