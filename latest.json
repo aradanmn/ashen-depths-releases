@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.68",
+  "version": "0.1.0-alpha.69",
   "published": "2026-12-07",
-  "notes": "Stairs up get a low stone footing so they sit on the floor instead of looking like they hover.",
+  "notes": "Stairs up: the stringer walls beside the steps now end at exactly wall height, so the top no longer sticks above the dungeon walls.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.68/ashen-depths-0.1.0-alpha.68-linux-aarch64.tar.gz",
-      "sha256": "c28ee5b710cebcefff0af21ffe6e5ea5b1c2391d88e6346817691e7a9c206a65",
-      "size": 7125163
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.69/ashen-depths-0.1.0-alpha.69-linux-aarch64.tar.gz",
+      "sha256": "2af29c95d5b186608eba0c648efd067200bfae69aed51489a03edc6447a7f573",
+      "size": 7125266
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.68/ashen-depths-0.1.0-alpha.68-linux-x86_64.tar.gz",
-      "sha256": "8a8788a471aa6f8130907ca3de0fbc46f97370f09b6599293a8c18ae0903cff6",
-      "size": 7362657
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.69/ashen-depths-0.1.0-alpha.69-linux-x86_64.tar.gz",
+      "sha256": "ebd761ef04309c2d33d864ad361492deff862939e5e88072e6e72b51273470cc",
+      "size": 7363251
     }
   }
 }
