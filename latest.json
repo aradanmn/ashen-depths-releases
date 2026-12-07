@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.67",
+  "version": "0.1.0-alpha.68",
   "published": "2026-12-07",
-  "notes": "Stairs up: seven steps climbing to exactly wall height (no tall slab), with the keyed landing on the top step.",
+  "notes": "Stairs up get a low stone footing so they sit on the floor instead of looking like they hover.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.67/ashen-depths-0.1.0-alpha.67-linux-aarch64.tar.gz",
-      "sha256": "9b0f11079d1f0bcea4c9eb422e0b7e259504223ce9af56f513a1a070d45527ca",
-      "size": 7123013
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.68/ashen-depths-0.1.0-alpha.68-linux-aarch64.tar.gz",
+      "sha256": "c28ee5b710cebcefff0af21ffe6e5ea5b1c2391d88e6346817691e7a9c206a65",
+      "size": 7125163
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.67/ashen-depths-0.1.0-alpha.67-linux-x86_64.tar.gz",
-      "sha256": "225be6087d4b4e3104f3ff4eaf49eab5798917a5992a19340607b43efd864a10",
-      "size": 7362157
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.68/ashen-depths-0.1.0-alpha.68-linux-x86_64.tar.gz",
+      "sha256": "8a8788a471aa6f8130907ca3de0fbc46f97370f09b6599293a8c18ae0903cff6",
+      "size": 7362657
     }
   }
 }
