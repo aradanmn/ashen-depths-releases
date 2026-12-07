@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.55",
+  "version": "0.1.0-alpha.56",
   "published": "2026-12-07",
-  "notes": "Cave mouths redone: a craggy cliff with a tall black arch cut into it, heavy jamb and lintel stones, hanging stalactites and an ember glow spilling out, turned to face you head-on (it used to be a dark lump seen edge-on). The Weeping Barrow's doorway is turned to face you too.",
+  "notes": "Caves rebuilt from many overlapping angular boulders in different stones, stacked in columns either side of the black mouth, with a ragged lintel and loose rubble in front, instead of one smooth lump. Free-standing boulders in the open areas are now built the same way (faceted rocks).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.55/ashen-depths-0.1.0-alpha.55-linux-aarch64.tar.gz",
-      "sha256": "2351a782d16f450f151f30689105058610cc31898c005693bb08764d297ac7ca",
-      "size": 5439506
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.56/ashen-depths-0.1.0-alpha.56-linux-aarch64.tar.gz",
+      "sha256": "c65ae1a1e52a8179b5ef0aff05d6c204b7a49016e0ec38dee87a7b28a8030add",
+      "size": 5442789
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.55/ashen-depths-0.1.0-alpha.55-linux-x86_64.tar.gz",
-      "sha256": "b47a85300c279b6776a8d383f59463d202392bd889acd054fc12a9ef5328cd87",
-      "size": 5673410
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.56/ashen-depths-0.1.0-alpha.56-linux-x86_64.tar.gz",
+      "sha256": "c0083d2d6217ac09225f4dcbb76413bf7c978e8318f7dea1c1de199a4dbe7fca",
+      "size": 5677360
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.55/ashen-depths-0.1.0-alpha.55-macos-universal.zip",
-      "sha256": "027e039c5ae22e360812ed59eb5ceaec73d4e5d40f97f7a0525990af8ad16de6",
-      "size": 4798003
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.56/ashen-depths-0.1.0-alpha.56-macos-universal.zip",
+      "sha256": "b6ee2cff0e5856f7762658f9cd5058db87f1db9cc261511405be7e50900e3a05",
+      "size": 4804430
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.55/ashen-depths-0.1.0-alpha.55-windows-x86_64.zip",
-      "sha256": "53fba0e039f714c4a2e747b3f102d39199cca7844ff979f75926e97eb1cec2ad",
-      "size": 2384573
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.56/ashen-depths-0.1.0-alpha.56-windows-x86_64.zip",
+      "sha256": "4e7b759ba041a30562e5d4a83a99389ab5adb616e58aadb372f04d3e4fa49d98",
+      "size": 2388697
     }
   }
 }
