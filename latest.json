@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.53",
+  "version": "0.1.0-alpha.54",
   "published": "2026-12-07",
-  "notes": "Phase B3 of the 3D art: the forge, anvil, strongbox, campfire, log benches, herb beds, healing circle and waypoint are 3D models rendered to pixel art.",
+  "notes": "Phase C of the 3D art: the dungeon entrances (cave mouth, ruined door, crypt, wooden door), Ashfall's gate post and stump, and all four side-dungeon buildings are 3D models. The Hollow Mill is a half-timbered mill house with a real wheel (rim, spokes and paddles) beside the river; the Drowned Chapel sits in its pond; the Weeping Barrow has standing stones and a wisp; the Bone Pit has a rib arch and skull stakes.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.53/ashen-depths-0.1.0-alpha.53-linux-aarch64.tar.gz",
-      "sha256": "bdabd65adcb882ccb3a782194d92ecafb69aa9d1b6d3999decfc137b5ab99895",
-      "size": 5429947
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.54/ashen-depths-0.1.0-alpha.54-linux-aarch64.tar.gz",
+      "sha256": "106a0793c3898828ff001bcf2fb5a565f420c3625486e984694774d65b5ac442",
+      "size": 5440134
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.53/ashen-depths-0.1.0-alpha.53-linux-x86_64.tar.gz",
-      "sha256": "f402265a3a5968f891a85f5808f542b9552fc829b42a1b933d66f6a336b3aedd",
-      "size": 5663501
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.54/ashen-depths-0.1.0-alpha.54-linux-x86_64.tar.gz",
+      "sha256": "1471000683edd8f837b357cb43d875e95f76fb92bf417369d351892af00f70ae",
+      "size": 5672274
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.53/ashen-depths-0.1.0-alpha.53-macos-universal.zip",
-      "sha256": "63aa2b87cbbadc515b5ee0623d0d791377cee4b2c46a388a7dd9482e1981abad",
-      "size": 4781261
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.54/ashen-depths-0.1.0-alpha.54-macos-universal.zip",
+      "sha256": "b110ca7055a29d38f90121085fcb7c08bf25dc2c5315d5a0efcd21e2e0013967",
+      "size": 4795247
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.53/ashen-depths-0.1.0-alpha.53-windows-x86_64.zip",
-      "sha256": "f3cbc8acf1f592cc64993bed620ae79c71620c7e5e288bfa525879e46160d5ad",
-      "size": 2374794
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.54/ashen-depths-0.1.0-alpha.54-windows-x86_64.zip",
+      "sha256": "84d6eef2094b7fb683e062641c7d4d51bd327faa1eed981c3b4600fa1b0e65df",
+      "size": 2382686
     }
   }
 }
