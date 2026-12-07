@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.52",
+  "version": "0.1.0-alpha.53",
   "published": "2026-12-07",
-  "notes": "Standing torches now clearly burn: each has a real flame that flickers (the previous version's flame was hidden, so it just looked like a pole). The sarcophagus is a little wider again.",
+  "notes": "Phase B3 of the 3D art: the forge, anvil, strongbox, campfire, log benches, herb beds, healing circle and waypoint are 3D models rendered to pixel art.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.52/ashen-depths-0.1.0-alpha.52-linux-aarch64.tar.gz",
-      "sha256": "992f611751a09d4df7c0563502a030668ea3f856f7734fe369f12df3f57510f2",
-      "size": 5428485
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.53/ashen-depths-0.1.0-alpha.53-linux-aarch64.tar.gz",
+      "sha256": "bdabd65adcb882ccb3a782194d92ecafb69aa9d1b6d3999decfc137b5ab99895",
+      "size": 5429947
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.52/ashen-depths-0.1.0-alpha.52-linux-x86_64.tar.gz",
-      "sha256": "76d7e8afdb650931eae1a33f8379335d369f54d482f8879d1fe9a71455c91d28",
-      "size": 5660575
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.53/ashen-depths-0.1.0-alpha.53-linux-x86_64.tar.gz",
+      "sha256": "f402265a3a5968f891a85f5808f542b9552fc829b42a1b933d66f6a336b3aedd",
+      "size": 5663501
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.52/ashen-depths-0.1.0-alpha.52-macos-universal.zip",
-      "sha256": "de1316d76f5057164788c447cacd0b3f0b8f7235089433de414b9cfa329d9a08",
-      "size": 4775671
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.53/ashen-depths-0.1.0-alpha.53-macos-universal.zip",
+      "sha256": "63aa2b87cbbadc515b5ee0623d0d791377cee4b2c46a388a7dd9482e1981abad",
+      "size": 4781261
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.52/ashen-depths-0.1.0-alpha.52-windows-x86_64.zip",
-      "sha256": "83d7429a9e3e6ae30676fc2771a05c3e06aab063662c48b14560a65ceac52f98",
-      "size": 2371525
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.53/ashen-depths-0.1.0-alpha.53-windows-x86_64.zip",
+      "sha256": "f3cbc8acf1f592cc64993bed620ae79c71620c7e5e288bfa525879e46160d5ad",
+      "size": 2374794
     }
   }
 }
