@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.61",
+  "version": "0.1.0-alpha.62",
   "published": "2026-12-07",
-  "notes": "Flames redone: a fat layered teardrop flame (red edge, orange, yellow, pale core, notched flickering tip) sits on the oil-soaked rag head of the torches. The brazier flame now sits in the bowl and the campfire flame rises from the logs. Standing torches have a rag-wrapped head instead of a grey cup.",
+  "notes": "Stairs down: the arched doorway at the foot of the flight is now sunk so its top is level with the top stair (nothing stands above the floor); it still glows as you walk up.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.61/ashen-depths-0.1.0-alpha.61-linux-aarch64.tar.gz",
-      "sha256": "b77b18f1928fd1aec1156436462473b150ecf72f0cc1a2a084206ff291a1a8f4",
-      "size": 7119647
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.62/ashen-depths-0.1.0-alpha.62-linux-aarch64.tar.gz",
+      "sha256": "8c50e9addd84a0692f9434fa5a355c760b875ca5e146d11084cc7fa1da66348d",
+      "size": 7119639
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.61/ashen-depths-0.1.0-alpha.61-linux-x86_64.tar.gz",
-      "sha256": "71b015c58d4a7fe93df2a076353bb20691c36f41abd195802f67aa268414c2a8",
-      "size": 7359309
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.62/ashen-depths-0.1.0-alpha.62-linux-x86_64.tar.gz",
+      "sha256": "a3b98edf6573fc8d1117e10c29be57789090c4ce1121900e2f13ee03ab74ee56",
+      "size": 7359343
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.61/ashen-depths-0.1.0-alpha.61-macos-universal.zip",
-      "sha256": "ae5cf7448245bab82843a57c530886c12c756fba4f16ec16d3aa535b01701807",
-      "size": 4833684
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.62/ashen-depths-0.1.0-alpha.62-macos-universal.zip",
+      "sha256": "3c947596338dd131dbf7321ffcb2f3f0a3a748cd6b698b2039fec57a76c5fa89",
+      "size": 4833536
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.61/ashen-depths-0.1.0-alpha.61-windows-x86_64.zip",
-      "sha256": "27bddfcadddcc863c6846510ae0c91565999a615d27507b76569b9852699f34a",
-      "size": 2403596
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.62/ashen-depths-0.1.0-alpha.62-windows-x86_64.zip",
+      "sha256": "83490db3004519beb2a5f7241961b33732dbf38c6dfd2ac136047cb5651495d3",
+      "size": 2403581
     }
   }
 }
