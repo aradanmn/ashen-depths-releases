@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.70",
+  "version": "0.1.0-alpha.71",
   "published": "2026-12-07",
-  "notes": "Stairs up and down now fit inside a single tile, so you can no longer stand on or beside the stair structure. Stairs up have their arched doorway back, cut into the wall at the top of the flight with its crown level with the wall tops. The pause menu is shorter and the interaction prompt hides behind pause/journal.",
+  "notes": "Torch flames sit higher on the rag head. The two benches by the Chronicler's campfire moved off the road onto the grass by the inn.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.70/ashen-depths-0.1.0-alpha.70-linux-aarch64.tar.gz",
-      "sha256": "9a35105a65314df6302e8257f02d57c6b75d5858b95168d9c5485a7dee22f9fc",
-      "size": 7124723
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.71/ashen-depths-0.1.0-alpha.71-linux-aarch64.tar.gz",
+      "sha256": "672b99c14d856e72de5efb47c9b8d023de1389054421e8c88609382ebca3525e",
+      "size": 7133084
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.70/ashen-depths-0.1.0-alpha.70-linux-x86_64.tar.gz",
-      "sha256": "961a671884aedfc66c2d741790cb460d2730d6b346a0b5c336791b6c68fe72a1",
-      "size": 7361593
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.71/ashen-depths-0.1.0-alpha.71-linux-x86_64.tar.gz",
+      "sha256": "aa64f1cd4cc76796451ed048154b277f18f3a06a9330dff4de94e04c76427601",
+      "size": 7371592
     }
   }
 }
