@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.47",
+  "version": "0.1.0-alpha.48",
   "published": "2026-12-07",
-  "notes": "Phase B2 of the 3D art: trees (pine, oak, autumn), the fountain, lamp posts, barrel and chest props (open and closed) and the three shrines are now 3D models rendered to pixel art, with soft shadows on the ground.",
+  "notes": "Fixes from your Deck photos: the black squares under trees are gone (ground shadows are now a soft dither), the dead trees are gnarled bare trees with forked branches instead of sign posts, chests and crates are shorter, the fountain is animated (rising droplets and ripples), the chapel tower no longer sticks out into the village so Mother Sera stands in front of its door, and the Chronicler stands in front of the tavern porch.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.47/ashen-depths-0.1.0-alpha.47-linux-aarch64.tar.gz",
-      "sha256": "1b4c4422b166077a98c84fc841565b6449e07792f7d3088acd759911e21ae4f5",
-      "size": 5423850
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.48/ashen-depths-0.1.0-alpha.48-linux-aarch64.tar.gz",
+      "sha256": "651d4b401738dd3d40a0b2d70ddb494a7515588b0b791c0eab1c0e5900017799",
+      "size": 5427378
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.47/ashen-depths-0.1.0-alpha.47-linux-x86_64.tar.gz",
-      "sha256": "b83605141f1ed14ccb21dcc6c3c36ac23260aceeaf22db6109b714ae0bb3aa7a",
-      "size": 5654922
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.48/ashen-depths-0.1.0-alpha.48-linux-x86_64.tar.gz",
+      "sha256": "52d171eceb5ad68d7b06ed8598a205685ff347919e9cf9d92321d04e19be40bd",
+      "size": 5658771
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.47/ashen-depths-0.1.0-alpha.47-macos-universal.zip",
-      "sha256": "650b149a81d8dc42b7732a4cb07049877ff425cf2003e459c7aae5d1229ce2fb",
-      "size": 4765670
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.48/ashen-depths-0.1.0-alpha.48-macos-universal.zip",
+      "sha256": "7cbea13db4af489041e9816b3ad5520f7637544fed75ff3c653b60752335461d",
+      "size": 4771140
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.47/ashen-depths-0.1.0-alpha.47-windows-x86_64.zip",
-      "sha256": "fa0dadb0de721f55ab28409f1ca473b48047ed826700316133661b786621b175",
-      "size": 2367085
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.48/ashen-depths-0.1.0-alpha.48-windows-x86_64.zip",
+      "sha256": "4ab7fa9f2f1c29b07809e4f228ede5dda9e9cff555eaad99ecf4f49d4495a994",
+      "size": 2369923
     }
   }
 }
