@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.65",
+  "version": "0.1.0-alpha.66",
   "published": "2026-12-07",
-  "notes": "Entrances in the open areas now stand with their backs to rock, so you cannot walk round behind them. An entrance only lights up when you are close and facing it.",
+  "notes": "The campfire is now one big fire: the three flames are merged into a single shape with joined cores and several tongues, so it reads as one fire.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.65/ashen-depths-0.1.0-alpha.65-linux-aarch64.tar.gz",
-      "sha256": "141070fbcd0ca8062086edf4413545177f79bd0bfb411c90196c5ca40de83f9f",
-      "size": 7121882
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.66/ashen-depths-0.1.0-alpha.66-linux-aarch64.tar.gz",
+      "sha256": "aa3c3ee221dc08ad42ee174c8ab35dc3cfe791645578c3c877d274f640ad2486",
+      "size": 7123187
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.65/ashen-depths-0.1.0-alpha.65-linux-x86_64.tar.gz",
-      "sha256": "12862e6926f3bc904a69fcc0ba5e5a3efaef03da16c4473e994804c3236d21ed",
-      "size": 7360762
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.66/ashen-depths-0.1.0-alpha.66-linux-x86_64.tar.gz",
+      "sha256": "f2a702c6987e55706c843ea0bff56bac0eb295979f09d0b90950bb4e835cfec1",
+      "size": 7362205
     }
   }
 }
