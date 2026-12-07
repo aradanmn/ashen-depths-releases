@@ -1,28 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.64",
+  "version": "0.1.0-alpha.65",
   "published": "2026-12-07",
-  "notes": "Stairs up now stand against the start room's west wall (as if descending from the floor above). Bookshelves and weapon racks stand flush against a wall, turned to match it. Furnishings keep 3 tiles from wall torches. The brazier has one flame; the campfire lost its front flame. Chests open away from the camera.",
+  "notes": "Entrances in the open areas now stand with their backs to rock, so you cannot walk round behind them. An entrance only lights up when you are close and facing it.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.64/ashen-depths-0.1.0-alpha.64-linux-aarch64.tar.gz",
-      "sha256": "4fcbbab8cca27a1b073788b0b2d2fd8c05c11fef094c57f2b9e5a67399f7a5af",
-      "size": 7121383
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.65/ashen-depths-0.1.0-alpha.65-linux-aarch64.tar.gz",
+      "sha256": "141070fbcd0ca8062086edf4413545177f79bd0bfb411c90196c5ca40de83f9f",
+      "size": 7121882
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.64/ashen-depths-0.1.0-alpha.64-linux-x86_64.tar.gz",
-      "sha256": "35c93233fdf28ace139fba9e7af01343e7a900be103db5b4a453cc8bdc633f51",
-      "size": 7361339
-    },
-    "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.64/ashen-depths-0.1.0-alpha.64-macos-universal.zip",
-      "sha256": "0d6ed06fd0f543a25fbffc0b6c7e1f3490746d2c20f566dc75e53db5afa5c533",
-      "size": 4840053
-    },
-    "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.64/ashen-depths-0.1.0-alpha.64-windows-x86_64.zip",
-      "sha256": "d7b5e94fae94f95da2bc69383b1e8cadd43bb8d931a6861b86a4e16a7caaa7e4",
-      "size": 2407100
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.65/ashen-depths-0.1.0-alpha.65-linux-x86_64.tar.gz",
+      "sha256": "12862e6926f3bc904a69fcc0ba5e5a3efaef03da16c4473e994804c3236d21ed",
+      "size": 7360762
     }
   }
 }
