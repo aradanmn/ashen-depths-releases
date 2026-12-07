@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.45",
+  "version": "0.1.0-alpha.46",
   "published": "2026-12-07",
-  "notes": "Phase B1 of the 3D art: weapon racks, barrels, crates, dead trees, boulders, gravestones, urns, statues, sarcophagi, braziers, bone heaps and bookshelves are now 3D models rendered to pixel art (smooth shading, real shadows, moss). More objects follow.",
+  "notes": "Barrels are shorter (about 30% less tall).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.45/ashen-depths-0.1.0-alpha.45-linux-aarch64.tar.gz",
-      "sha256": "a9f88e9711a78ef2f9f6fd75e46f8f25883da8c441f661d4ee2657a13a91c331",
-      "size": 5416433
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.46/ashen-depths-0.1.0-alpha.46-linux-aarch64.tar.gz",
+      "sha256": "df0ddc3fd88a19176f63c5e7486b5a1c5db66841e8b8d0c75183f8cf9543fed4",
+      "size": 5416552
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.45/ashen-depths-0.1.0-alpha.45-linux-x86_64.tar.gz",
-      "sha256": "369932ea3f346178e70f476980d75ea89974c99aa988d0163196a20fe8abb00c",
-      "size": 5649987
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.46/ashen-depths-0.1.0-alpha.46-linux-x86_64.tar.gz",
+      "sha256": "ace735752c4ff44ca4d32cfaf35f6c8afce7feee21bb2879526e26e7746231b3",
+      "size": 5649861
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.45/ashen-depths-0.1.0-alpha.45-macos-universal.zip",
-      "sha256": "44dadf952a06aa68ffe2a33280e1eec84ca798a8e19f886c70ccf6acef1ccd37",
-      "size": 4753345
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.46/ashen-depths-0.1.0-alpha.46-macos-universal.zip",
+      "sha256": "a1136bfacbd03bbb1fe40001da595adcd58ac50a6c42631a062a48057b2749d1",
+      "size": 4753346
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.45/ashen-depths-0.1.0-alpha.45-windows-x86_64.zip",
-      "sha256": "759b8789e9e441816b70ca3d660f856f5777c9f423065102991e1a2100b1f59e",
-      "size": 2360006
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.46/ashen-depths-0.1.0-alpha.46-windows-x86_64.zip",
+      "sha256": "39b2f270b434b964a00c39e0ba753b1d415bd313467f4416f8fdf371845182fd",
+      "size": 2360142
     }
   }
 }
