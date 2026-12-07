@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.71",
+  "version": "0.1.0-alpha.72",
   "published": "2026-12-07",
-  "notes": "Torch flames sit higher on the rag head. The two benches by the Chronicler's campfire moved off the road onto the grass by the inn.",
+  "notes": "Caves: the cave entrance is now a smooth rock mound with a stairwell cut into it (steps down to a dark doorway, stalagmites beside it) instead of a full door. The keep-out zone behind every open-area entrance is much bigger (solid rock up to seven tiles back), so you cannot walk behind it. The first dungeon, entered by the cave, is now THE SODDEN CAVES: mud floors with puddles, boulder walls, stalagmite columns and stalagmite furnishings, not cobblestones. Dungeon looks now follow the entrance: cave, ruined cellars, crypt, hollow hall.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.71/ashen-depths-0.1.0-alpha.71-linux-aarch64.tar.gz",
-      "sha256": "672b99c14d856e72de5efb47c9b8d023de1389054421e8c88609382ebca3525e",
-      "size": 7133084
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.72/ashen-depths-0.1.0-alpha.72-linux-aarch64.tar.gz",
+      "sha256": "2465c541c9a34c3100f9583049e632ab7311a79d68a14a784d8fb823586df2cb",
+      "size": 7134361
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.71/ashen-depths-0.1.0-alpha.71-linux-x86_64.tar.gz",
-      "sha256": "aa64f1cd4cc76796451ed048154b277f18f3a06a9330dff4de94e04c76427601",
-      "size": 7371592
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.72/ashen-depths-0.1.0-alpha.72-linux-x86_64.tar.gz",
+      "sha256": "3b9bacd79fc5591202d4f903649d1babef119aaeb351e62a00987b156a1df4b1",
+      "size": 7372014
     }
   }
 }
