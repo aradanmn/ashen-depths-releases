@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.58",
+  "version": "0.1.0-alpha.59",
   "published": "2026-12-07",
-  "notes": "Dungeon walls and pillars are now 3D-modelled stone blocks (plain, mossy, cracked, crumbling) in each theme's colour, and the open-area rock walls are faceted boulder heaps. Set ASHEN_ART=2d for the old painted look.",
+  "notes": "Fixes: no more black squares under the village trees. Benches are plank benches with a back. Waypoint pillars removed. Campfire logs and bone piles redone with real logs and bones (skull, ribcage, long bones). Open areas now have brown dirt trails from the west gate to the dungeon mouth, the side dungeon and the east gate (dirt only appears on trails). Caves keep their own colour in dim light.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.58/ashen-depths-0.1.0-alpha.58-linux-aarch64.tar.gz",
-      "sha256": "b5be5200b9e4a71bd23a3578a6255fcae7fbd2c38abd1236b61e645bb609bc40",
-      "size": 5449226
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.59/ashen-depths-0.1.0-alpha.59-linux-aarch64.tar.gz",
+      "sha256": "4ee1f38655b6dec6d0adbf61abc9df565d44197d9d02366188c3b736f5a47d9c",
+      "size": 7111855
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.58/ashen-depths-0.1.0-alpha.58-linux-x86_64.tar.gz",
-      "sha256": "702bc815a2e4c4ca6d3999d275afe87fb0a709bd9de65787d2b8bc377131b527",
-      "size": 5688423
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.59/ashen-depths-0.1.0-alpha.59-linux-x86_64.tar.gz",
+      "sha256": "197e9313cfa6f43335fc68a7aa864aa1aa45f76b58d4710494b5758a3108bf7f",
+      "size": 7353753
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.58/ashen-depths-0.1.0-alpha.58-macos-universal.zip",
-      "sha256": "7ca2930e68074220c787498ba91ec7e9103d40d211520942b842b190c3409392",
-      "size": 4817447
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.59/ashen-depths-0.1.0-alpha.59-macos-universal.zip",
+      "sha256": "f8af10784941242788fa361b5c72519351cce9a299987eaf594bb61275b529a1",
+      "size": 4825255
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.58/ashen-depths-0.1.0-alpha.58-windows-x86_64.zip",
-      "sha256": "be1d3d163c797cc104e16d36e373bf2494fe89b669c7ade24a0a48188d4b527a",
-      "size": 2394537
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.59/ashen-depths-0.1.0-alpha.59-windows-x86_64.zip",
+      "sha256": "95d894955883e7fd4baec8723c9814173e12a8422fbe037235afb408ab3e119a",
+      "size": 2398448
     }
   }
 }
