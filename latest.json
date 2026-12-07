@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.43",
-  "published": "2026-12-06",
-  "notes": "Pyrebinder toned down: the staff shot now reaches about 8 tiles (was 14), hits a little softer and fires slower; Fire Bolt costs 12 mana with a longer cooldown; less mana regen and less life. Monsters also move 15% faster to match your 20% faster walking.",
+  "version": "0.1.0-alpha.44",
+  "published": "2026-12-07",
+  "notes": "Phase A of the 3D art: Ashfall's four buildings (chapel, smithy, keep, tavern) are now 3D models rendered to pixel art, with real shadows, mossy walls, broken roofs showing rafters, and fallen stone. (Set ASHEN_ART=2d to get the old painted ones back.)",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.43/ashen-depths-0.1.0-alpha.43-linux-aarch64.tar.gz",
-      "sha256": "254c7fc462573fcc68081f1c235412801a92c5c9e6a7527e8e19f8ae036b27d9",
-      "size": 2378911
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.44/ashen-depths-0.1.0-alpha.44-linux-aarch64.tar.gz",
+      "sha256": "674a25da1b5daf90e83d9b19de9753aba8b9469054b8c7a2abf2f2372856d302",
+      "size": 5405712
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.43/ashen-depths-0.1.0-alpha.43-linux-x86_64.tar.gz",
-      "sha256": "52732edb78218bb577a07a707e8666cbaa1858b71ad8e2f94ee543b2bcdba8d9",
-      "size": 2611177
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.44/ashen-depths-0.1.0-alpha.44-linux-x86_64.tar.gz",
+      "sha256": "e5f5a57e7d8b7fadd54a30d0dea1fe89f675d1fb2ffe7b4d124484802541414c",
+      "size": 5638813
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.43/ashen-depths-0.1.0-alpha.43-macos-universal.zip",
-      "sha256": "f5dc1d611fc3cf9c6f57a5d36f09ea738594048eda68d53a232dc736e797332b",
-      "size": 4699285
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.44/ashen-depths-0.1.0-alpha.44-macos-universal.zip",
+      "sha256": "195e987adff479278f109caa94678a10435bd93e1b2ca1efd17a139520895cad",
+      "size": 4735379
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.43/ashen-depths-0.1.0-alpha.43-windows-x86_64.zip",
-      "sha256": "36a36d12d1b8c9a0a602b7dfccb8b86513e8b15b4be8a339811978c5cbd6d9fc",
-      "size": 2334951
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.44/ashen-depths-0.1.0-alpha.44-windows-x86_64.zip",
+      "sha256": "77c2d504cea245a05a062cb1353eab7803d7f631b8ca070f04e717da43f87aeb",
+      "size": 2349375
     }
   }
 }
