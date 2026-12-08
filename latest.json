@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.93",
+  "version": "0.1.0-alpha.94",
   "published": "2026-12-08",
-  "notes": "Soft locks now follow the story's table: Ashen Road checkpoint, tribute gate (pay, fight or sneak flags), Cinder Row bridge, Glade fork ward walls, flooded Sunken Road, Abbey Causeway; doors for the manor's rear, the ash storm and the well-house say why they are shut. New broken-bridge barrier.",
+  "notes": "Chapter One people: Cael, the apprentice, carter, chandler, elder, captain, pilgrim, heretic, villagers in three colourings, Lampwright and Free Warden, plus the bosses Grimtooth and the Abbot (art review, last page).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.93/ashen-depths-0.1.0-alpha.93-linux-aarch64.tar.gz",
-      "sha256": "d242b8a21e9f97995e0d1251ed28468c99bd12d5d24ddeae98b8516e26949f4e",
-      "size": 7308518
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.94/ashen-depths-0.1.0-alpha.94-linux-aarch64.tar.gz",
+      "sha256": "2efed9a4ac56bf6ac7d0f3dd0c16852c002d97ab43414cea22f4942e156dc24e",
+      "size": 7311126
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.93/ashen-depths-0.1.0-alpha.93-linux-x86_64.tar.gz",
-      "sha256": "fd76d37ccc6c4c0fd0174670d210526cf96f170d793c99816065f72f47b3ee60",
-      "size": 7558687
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.94/ashen-depths-0.1.0-alpha.94-linux-x86_64.tar.gz",
+      "sha256": "3e992cbdfb054eeb48d71ba19dfa0f579204b7cf9c559d758d7bebef41f52fbd",
+      "size": 7561513
     }
   }
 }
