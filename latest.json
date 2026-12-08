@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.115",
+  "version": "0.1.0-alpha.116",
   "published": "2026-12-08",
-  "notes": "Hero creation screen: class list (three planned classes shown greyed), big portrait, look, a name (typed or rolled), BEGIN. The hero's name is saved and shown in the HUD.",
+  "notes": "TEST MENU: SPAWN packs no longer leave monsters stranded at the map corner when their spot is blocked; GO rows no longer drop you at the start of the act if the room centre is blocked.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.115/ashen-depths-0.1.0-alpha.115-linux-aarch64.tar.gz",
-      "sha256": "8bb949bb04f2e276798320b128d6598a614c5f57036c74c5950d6d9c152bd909",
-      "size": 2872741
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.116/ashen-depths-0.1.0-alpha.116-linux-aarch64.tar.gz",
+      "sha256": "e5fdb36349ca350a70c9e376776ba8c7398cb8b64c0adc730486ddbe54e1d6f7",
+      "size": 2874414
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.115/ashen-depths-0.1.0-alpha.115-linux-x86_64.tar.gz",
-      "sha256": "b42da6d9e9c9b1e8ea6e8aaf777be9082673c74f12d8ef9744db4495b2ef1f84",
-      "size": 3148841
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.116/ashen-depths-0.1.0-alpha.116-linux-x86_64.tar.gz",
+      "sha256": "c4e2406587c4219fe3092ace6039cf61069dcb8eb1d9a8c83e89a1fba4360641",
+      "size": 3150365
     }
   }
 }
