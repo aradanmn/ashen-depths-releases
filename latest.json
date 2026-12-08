@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.112",
+  "version": "0.1.0-alpha.113",
   "published": "2026-12-08",
-  "notes": "Test menu on the title screen and pause menu: switch on the new fighting and the story world, spawn monster packs, jump to Act I and II places and the boss fights, god mode, hero level 12. No command line needed.",
+  "notes": "Play log: the game records what happened while playing (time per area, kills, damage by source, potions, drops, deaths, milestones) to a local file; the balance tool reads it and reports how long the content lasts. Test menu row to save it. Smaller download.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.112/ashen-depths-0.1.0-alpha.112-linux-aarch64.tar.gz",
-      "sha256": "0b0f63835d7c31f4cb1740a26572b4c610f60ef96bc94d3cd6fdb035a215ec41",
-      "size": 7507606
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.113/ashen-depths-0.1.0-alpha.113-linux-aarch64.tar.gz",
+      "sha256": "bfde18f1773590fca2f9f946302f3ed4542697de24b4f334fafba7ee5dc9be42",
+      "size": 2863972
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.112/ashen-depths-0.1.0-alpha.112-linux-x86_64.tar.gz",
-      "sha256": "09998118d0847c70782e578a7d231a4532332c6b246028bd94438af58361de1a",
-      "size": 7779665
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.113/ashen-depths-0.1.0-alpha.113-linux-x86_64.tar.gz",
+      "sha256": "4dbaa5bf1d5919c0a07aaf6fb6ab3df507a266297124a16351d1efebe430964b",
+      "size": 3140316
     }
   }
 }
