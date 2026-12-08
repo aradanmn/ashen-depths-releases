@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.118",
+  "version": "0.1.0-alpha.119",
   "published": "2026-12-08",
-  "notes": "Enemy names and health bars over every enemy in sight, champions named too; target an enemy by clicking it or pointing the right stick, and attacks and bolts go to it.",
+  "notes": "Story characters no longer stack at the map corner when their spot is blocked (two names printed on top of each other); they stand at the nearest open ground to where the story put them.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.118/ashen-depths-0.1.0-alpha.118-linux-aarch64.tar.gz",
-      "sha256": "6cdf160e8afbed37ca2fcfc39344efd93451b7a84604659cdc8e2e6143b93a77",
-      "size": 2879529
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.119/ashen-depths-0.1.0-alpha.119-linux-aarch64.tar.gz",
+      "sha256": "ede2a9285e0551b8c2d0b201361e77416601a89dcae5af158342827266167cb6",
+      "size": 2878990
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.118/ashen-depths-0.1.0-alpha.118-linux-x86_64.tar.gz",
-      "sha256": "95d60a870ab96f2c640ba0cf6a300a6a75eb268a410dfadcc4394ea336319ba6",
-      "size": 3156345
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.119/ashen-depths-0.1.0-alpha.119-linux-x86_64.tar.gz",
+      "sha256": "5b59b0e919c91d63da2ef846113dba5387db53b998b40f1e77e8c61cd0c17877",
+      "size": 3156668
     }
   }
 }
