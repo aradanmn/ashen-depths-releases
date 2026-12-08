@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.116",
+  "version": "0.1.0-alpha.117",
   "published": "2026-12-08",
-  "notes": "TEST MENU: SPAWN packs no longer leave monsters stranded at the map corner when their spot is blocked; GO rows no longer drop you at the start of the act if the room centre is blocked.",
+  "notes": "Life and mana potions have separate cooldowns. Interact, dash and potion presses are no longer lost on frames where no game tick runs (this made A on doors, items and waypoints fail some of the time).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.116/ashen-depths-0.1.0-alpha.116-linux-aarch64.tar.gz",
-      "sha256": "e5fdb36349ca350a70c9e376776ba8c7398cb8b64c0adc730486ddbe54e1d6f7",
-      "size": 2874414
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.117/ashen-depths-0.1.0-alpha.117-linux-aarch64.tar.gz",
+      "sha256": "b82d36865782686c77f6f63ac14a42d6a12c52029553aead9305b44d55267eed",
+      "size": 2874330
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.116/ashen-depths-0.1.0-alpha.116-linux-x86_64.tar.gz",
-      "sha256": "c4e2406587c4219fe3092ace6039cf61069dcb8eb1d9a8c83e89a1fba4360641",
-      "size": 3150365
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.117/ashen-depths-0.1.0-alpha.117-linux-x86_64.tar.gz",
+      "sha256": "ba4dc42b6cc938055f9ba437827619894af8d6e256a9657a25440396714b957f",
+      "size": 3150487
     }
   }
 }
