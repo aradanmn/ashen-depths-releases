@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.73",
+  "version": "0.1.0-alpha.74",
   "published": "2026-12-08",
-  "notes": "The side chapel is now THE CRACKED CHAPEL and stands on dry ground (the pond is gone): Act I has no water.",
+  "notes": "Behind the scenes only (no change you should see): the rules about areas (what is below, above, where you arrive, the look, waypoints, prompts) now live in one place. Includes the merged co-op groundwork and network crate (single player unchanged).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.73/ashen-depths-0.1.0-alpha.73-linux-aarch64.tar.gz",
-      "sha256": "e749f1e45db6ac8fdf100e50984332a7f67f8dbc28b5870d12cc8ff62141bd2b",
-      "size": 7152339
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.74/ashen-depths-0.1.0-alpha.74-linux-aarch64.tar.gz",
+      "sha256": "8c96d5479c0dc35371317fab298242105c5fb6c11aafb88573f59b3e6b401545",
+      "size": 7166552
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.73/ashen-depths-0.1.0-alpha.73-linux-x86_64.tar.gz",
-      "sha256": "6a24065c000d452a03947a03100dacdebeda970943e2014c6df62718bdc3160b",
-      "size": 7388871
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.74/ashen-depths-0.1.0-alpha.74-linux-x86_64.tar.gz",
+      "sha256": "febbdf7ae4d06e939bcd62c0e23205eabc86d62900eb8b76138d48fdd3186ef7",
+      "size": 7406954
     }
   }
 }
