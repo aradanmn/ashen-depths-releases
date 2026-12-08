@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.96",
+  "version": "0.1.0-alpha.97",
   "published": "2026-12-08",
-  "notes": "Flooded dungeons: the Culvert of Carts, Wayrest Wellworks and Drowned Abbey now have marsh floors and deep ponds in their rooms. The dungeon name no longer shows twice.",
+  "notes": "Act map regions get their own dressing: the crown waystone, scarecrows, standing stones, bone heaps, ward-stones; Act II's wet end gets marsh and deep ponds (seamless world, flagged off).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.96/ashen-depths-0.1.0-alpha.96-linux-aarch64.tar.gz",
-      "sha256": "5547c776faf33cbd4047d8dcd501c2e4cfab85b33e979164d9a6b38bfb839b2c",
-      "size": 7322353
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.97/ashen-depths-0.1.0-alpha.97-linux-aarch64.tar.gz",
+      "sha256": "3510c7318ac13421d0842b68455eb826879c693758f74e92b09b5da13871463b",
+      "size": 7325948
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.96/ashen-depths-0.1.0-alpha.96-linux-x86_64.tar.gz",
-      "sha256": "89cbe256be257f41a0c33ddbb92fc2966056a2e37dca90f507ad9f023660a254",
-      "size": 7570271
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.97/ashen-depths-0.1.0-alpha.97-linux-x86_64.tar.gz",
+      "sha256": "44141e5f40cf40c6ed0fda9ff7502081ba89a4217d53d1d96a1ff8fa890c2121",
+      "size": 7573163
     }
   }
 }
