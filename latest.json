@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.113",
+  "version": "0.1.0-alpha.114",
   "published": "2026-12-08",
-  "notes": "Play log: the game records what happened while playing (time per area, kills, damage by source, potions, drops, deaths, milestones) to a local file; the balance tool reads it and reports how long the content lasts. Test menu row to save it. Smaller download.",
+  "notes": "Play log: on by default, PLAY LOG on/off switch in the TEST MENU, EXPORT PLAY LOG row (dated file in Downloads) and a playlogs/ folder for uploading logs to GitHub.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.113/ashen-depths-0.1.0-alpha.113-linux-aarch64.tar.gz",
-      "sha256": "bfde18f1773590fca2f9f946302f3ed4542697de24b4f334fafba7ee5dc9be42",
-      "size": 2863972
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.114/ashen-depths-0.1.0-alpha.114-linux-aarch64.tar.gz",
+      "sha256": "d0b28167206d9c2fd1de27894da76493d56b50419e09e8193fea9b59992762cd",
+      "size": 2865792
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.113/ashen-depths-0.1.0-alpha.113-linux-x86_64.tar.gz",
-      "sha256": "4dbaa5bf1d5919c0a07aaf6fb6ab3df507a266297124a16351d1efebe430964b",
-      "size": 3140316
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.114/ashen-depths-0.1.0-alpha.114-linux-x86_64.tar.gz",
+      "sha256": "f0f3d89e10df456a5fa949c317779c0412f39662531899b5ac40da031f437984",
+      "size": 3141879
     }
   }
 }
