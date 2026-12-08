@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.109",
+  "version": "0.1.0-alpha.110",
   "published": "2026-12-08",
-  "notes": "New fighting, step one (off by default; --combat2 or --seamless): poison, burn and slow on heroes; fire bursts, blight pools, healers and summoners; four new casters.",
+  "notes": "New fighting, step two (off by default; --combat2 or --seamless): packs press in turns and back off, archers and casters keep range and take cover between shots, soldiers screen casters, healers and summoners stay behind.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.109/ashen-depths-0.1.0-alpha.109-linux-aarch64.tar.gz",
-      "sha256": "7ce33fe3182f422239cab62d76f1b695ad9dd190642c3d2c3edc42283e18f0b4",
-      "size": 7471644
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.110/ashen-depths-0.1.0-alpha.110-linux-aarch64.tar.gz",
+      "sha256": "d7240860f83c2928aa36c63b78aea0707092f30dff86b96cb5b3337792421901",
+      "size": 7478967
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.109/ashen-depths-0.1.0-alpha.109-linux-x86_64.tar.gz",
-      "sha256": "4378180b64108c1eeb5b075815cd707d10847646597528a1cae9f1c67e13499f",
-      "size": 7740327
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.110/ashen-depths-0.1.0-alpha.110-linux-x86_64.tar.gz",
+      "sha256": "39aa427696279bcd70f76bdc42b329e45613e94046a06ed28d9c28e64faf7a38",
+      "size": 7747649
     }
   }
 }
