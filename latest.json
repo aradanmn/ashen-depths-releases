@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.87",
+  "version": "0.1.0-alpha.88",
   "published": "2026-12-08",
-  "notes": "Fog reworked: open areas now show 15 tiles around you and fade into fog with distance, so the map no longer draws in as you walk. Dungeons re-keyed to the approved Act I and II table (names, entrances, looks) with a new culvert arch entrance.",
+  "notes": "Kept fires: a campfire's light now holds the Gloam's creatures out (4.5-tile radius, dashed ring on the ground); people still walk in. Act II chapter dungeons 3, 3, 4, 4 floors. Town no longer fogged.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.87/ashen-depths-0.1.0-alpha.87-linux-aarch64.tar.gz",
-      "sha256": "056a95139fbec4f11c698755f0bf5773fcff1f90f981301c418c358c3cc1f96b",
-      "size": 7267639
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.88/ashen-depths-0.1.0-alpha.88-linux-aarch64.tar.gz",
+      "sha256": "813aaeaea19bb2e536d07f1ffc8d996ae3b4a1c7dd623a969212d42ec7294e0c",
+      "size": 7269043
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.87/ashen-depths-0.1.0-alpha.87-linux-x86_64.tar.gz",
-      "sha256": "70f5571e24a4e8ea571fcb9809d9357dced8ae4b0ffa50676983bdd25156aadb",
-      "size": 7515817
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.88/ashen-depths-0.1.0-alpha.88-linux-x86_64.tar.gz",
+      "sha256": "9847d99dddf2cb5138f26429c92a9f4322f6f53151154f600a153ed9e7114d8b",
+      "size": 7516734
     }
   }
 }
