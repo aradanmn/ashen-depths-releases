@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.117",
+  "version": "0.1.0-alpha.118",
   "published": "2026-12-08",
-  "notes": "Life and mana potions have separate cooldowns. Interact, dash and potion presses are no longer lost on frames where no game tick runs (this made A on doors, items and waypoints fail some of the time).",
+  "notes": "Enemy names and health bars over every enemy in sight, champions named too; target an enemy by clicking it or pointing the right stick, and attacks and bolts go to it.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.117/ashen-depths-0.1.0-alpha.117-linux-aarch64.tar.gz",
-      "sha256": "b82d36865782686c77f6f63ac14a42d6a12c52029553aead9305b44d55267eed",
-      "size": 2874330
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.118/ashen-depths-0.1.0-alpha.118-linux-aarch64.tar.gz",
+      "sha256": "6cdf160e8afbed37ca2fcfc39344efd93451b7a84604659cdc8e2e6143b93a77",
+      "size": 2879529
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.117/ashen-depths-0.1.0-alpha.117-linux-x86_64.tar.gz",
-      "sha256": "ba4dc42b6cc938055f9ba437827619894af8d6e256a9657a25440396714b957f",
-      "size": 3150487
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.118/ashen-depths-0.1.0-alpha.118-linux-x86_64.tar.gz",
+      "sha256": "95d60a870ab96f2c640ba0cf6a300a6a75eb268a410dfadcc4394ea336319ba6",
+      "size": 3156345
     }
   }
 }
