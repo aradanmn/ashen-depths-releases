@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.111",
+  "version": "0.1.0-alpha.112",
   "published": "2026-12-08",
-  "notes": "New fighting, step three (off by default; --combat2 or --seamless): boss battles as scripts; Grimtooth calls his men to shield him, the Abbot burns the ground; phases, enrage, pools, novas.",
+  "notes": "Test menu on the title screen and pause menu: switch on the new fighting and the story world, spawn monster packs, jump to Act I and II places and the boss fights, god mode, hero level 12. No command line needed.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.111/ashen-depths-0.1.0-alpha.111-linux-aarch64.tar.gz",
-      "sha256": "095d4256a9176334aad73c42b26c1d367273ae5c97955367bcb9f88be35f7ff1",
-      "size": 7501454
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.112/ashen-depths-0.1.0-alpha.112-linux-aarch64.tar.gz",
+      "sha256": "0b0f63835d7c31f4cb1740a26572b4c610f60ef96bc94d3cd6fdb035a215ec41",
+      "size": 7507606
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.111/ashen-depths-0.1.0-alpha.111-linux-x86_64.tar.gz",
-      "sha256": "f0b78f1613049bf814d7cd9db2c5eb103fb9227c3158f3374f46c2e283c44bec",
-      "size": 7773949
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.112/ashen-depths-0.1.0-alpha.112-linux-x86_64.tar.gz",
+      "sha256": "09998118d0847c70782e578a7d231a4532332c6b246028bd94438af58361de1a",
+      "size": 7779665
     }
   }
 }
