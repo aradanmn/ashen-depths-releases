@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.82",
+  "version": "0.1.0-alpha.83",
   "published": "2026-12-08",
-  "notes": "Object variants grow: barrels, crates, strongboxes, benches, herb beds, urns, statues, boulders, gravestones, bone heaps, stalagmites, dead trees now come in 8 looks (turned, reseeded, recoloured, with moss/cracks/soot/blood decals), picked by tile.",
+  "notes": "Village houses come in four colourways (roof and wall colours) so settlements in the seamless world vary; art review gets a page per colourway.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.82/ashen-depths-0.1.0-alpha.82-linux-aarch64.tar.gz",
-      "sha256": "c63b037e8ceb087b4e161c59f383e79701b6e854db624b766d65010c6fb94ec4",
-      "size": 7248908
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.83/ashen-depths-0.1.0-alpha.83-linux-aarch64.tar.gz",
+      "sha256": "788e1989bb0f1d50d16b5441c57e5174b6be687da7c5799cac054fdc560a18c4",
+      "size": 7251974
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.82/ashen-depths-0.1.0-alpha.82-linux-x86_64.tar.gz",
-      "sha256": "a3cae671d96fd2d718f63bc5267ce44a3638f367f161ca2f81882ee5ba277790",
-      "size": 7498340
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.83/ashen-depths-0.1.0-alpha.83-linux-x86_64.tar.gz",
+      "sha256": "c1fb98079773a40875368beae8d016293dde171c7cfbf2c7d36f6b3b47f6b9ca",
+      "size": 7500414
     }
   }
 }
