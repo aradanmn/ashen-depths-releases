@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.94",
+  "version": "0.1.0-alpha.95",
   "published": "2026-12-08",
-  "notes": "Chapter One people: Cael, the apprentice, carter, chandler, elder, captain, pilgrim, heretic, villagers in three colourings, Lampwright and Free Warden, plus the bosses Grimtooth and the Abbot (art review, last page).",
+  "notes": "Story icons: quest, letter, Spark, Lantern states, faction emblems, memory shard, locked-way hint, settlement upgrade pieces (art review).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.94/ashen-depths-0.1.0-alpha.94-linux-aarch64.tar.gz",
-      "sha256": "2efed9a4ac56bf6ac7d0f3dd0c16852c002d97ab43414cea22f4942e156dc24e",
-      "size": 7311126
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.95/ashen-depths-0.1.0-alpha.95-linux-aarch64.tar.gz",
+      "sha256": "73c064efba94a93b13c0b538e732b2410739d24b1114dc04c51dfaab1eed23e6",
+      "size": 7321255
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.94/ashen-depths-0.1.0-alpha.94-linux-x86_64.tar.gz",
-      "sha256": "3e992cbdfb054eeb48d71ba19dfa0f579204b7cf9c559d758d7bebef41f52fbd",
-      "size": 7561513
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.95/ashen-depths-0.1.0-alpha.95-linux-x86_64.tar.gz",
+      "sha256": "a90758eb7d1d097eeca943f371e11696d5e3f4ee30c78c16859441e7232c9bad",
+      "size": 7570041
     }
   }
 }
