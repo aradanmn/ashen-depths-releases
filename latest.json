@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.75",
+  "version": "0.1.0-alpha.76",
   "published": "2026-12-08",
-  "notes": "Behind the scenes (nothing you should see): travelling between areas now keeps the whole session (hero, party, campaign, loot mode, visited areas) by construction instead of copying a hand-picked list across, which removes a class of bugs.",
+  "notes": "Behind the scenes: every area has a stable ID, waypoints are a set of IDs instead of a 32-bit mask, and old saves are migrated. (If a Continue from an old save misbehaves, tell me.)",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.75/ashen-depths-0.1.0-alpha.75-linux-aarch64.tar.gz",
-      "sha256": "ff57286aaa609c05055d6305dd2195b826b98d53a5165f1e80ec59f5018ccb25",
-      "size": 7179043
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.76/ashen-depths-0.1.0-alpha.76-linux-aarch64.tar.gz",
+      "sha256": "ae8f30d39028cd0139862de276733d574961bc214cd47b266de264dd7d0f37b9",
+      "size": 7194737
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.75/ashen-depths-0.1.0-alpha.75-linux-x86_64.tar.gz",
-      "sha256": "54b1e8be84ccdbe1b66389f60e5bb9fb926df4d62e32f964f7c1768e2525c517",
-      "size": 7421161
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.76/ashen-depths-0.1.0-alpha.76-linux-x86_64.tar.gz",
+      "sha256": "67b3aeffeedd261c4eef886ef05e5ee1b2d2ad592c37687ce007be48fa254d23",
+      "size": 7441182
     }
   }
 }
