@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.120",
+  "version": "0.1.0-alpha.121",
   "published": "2026-12-08",
-  "notes": "Ashfall: the Chronicler now only saves the game (talk to him to record your deeds); chapter quests are given by a new quest giver, THE MAYOR (placeholder name).",
+  "notes": "New title menu (MULTIPLAYER preview, EXTRAS), host/join/lobby preview screens, reworked in-game overlay (party panel, quest tracker, boss bar, status icons), redrawn Weeping Barrow and a real Marchmont Manor, dark ground patches fixed (unseen tiles in the lee of rocks and trees), dialogue names gold and speech white, the quest giver speaks only for himself and the Chronicler gives the opening.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.120/ashen-depths-0.1.0-alpha.120-linux-aarch64.tar.gz",
-      "sha256": "12f33ffaa5266520a7e69cf48f0c669f404872714ef29b7e11237e3e035c8d47",
-      "size": 2880849
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.121/ashen-depths-0.1.0-alpha.121-linux-aarch64.tar.gz",
+      "sha256": "d79740090f81239c6c5d952e0a24cde55f042bd62bb23c9caca2f0e4ce7c5fcf",
+      "size": 2923569
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.120/ashen-depths-0.1.0-alpha.120-linux-x86_64.tar.gz",
-      "sha256": "5301e9797bc7a1897840ee632875e5ab2a6fb6f1030cba294ed3ef67ee83644f",
-      "size": 3157723
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.121/ashen-depths-0.1.0-alpha.121-linux-x86_64.tar.gz",
+      "sha256": "11b0a2643b96034cd6dd15266210fb5135faae2ca7dbac0ce0be83ffb3f148aa",
+      "size": 3203958
     }
   }
 }
