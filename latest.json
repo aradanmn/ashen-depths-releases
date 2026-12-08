@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.88",
+  "version": "0.1.0-alpha.89",
   "published": "2026-12-08",
-  "notes": "Kept fires: a campfire's light now holds the Gloam's creatures out (4.5-tile radius, dashed ring on the ground); people still walk in. Act II chapter dungeons 3, 3, 4, 4 floors. Town no longer fogged.",
+  "notes": "Beacon fires: each open area has a cold campfire by its waypoint; finishing the chapter's quest lights it, and only a lit fire holds the Gloam back.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.88/ashen-depths-0.1.0-alpha.88-linux-aarch64.tar.gz",
-      "sha256": "813aaeaea19bb2e536d07f1ffc8d996ae3b4a1c7dd623a969212d42ec7294e0c",
-      "size": 7269043
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.89/ashen-depths-0.1.0-alpha.89-linux-aarch64.tar.gz",
+      "sha256": "df45d8d4b49b0a1e1ca21a12366a4f5f8f17f4d3246584df43581f9a780b80c0",
+      "size": 7271505
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.88/ashen-depths-0.1.0-alpha.88-linux-x86_64.tar.gz",
-      "sha256": "9847d99dddf2cb5138f26429c92a9f4322f6f53151154f600a153ed9e7114d8b",
-      "size": 7516734
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.89/ashen-depths-0.1.0-alpha.89-linux-x86_64.tar.gz",
+      "sha256": "2800387871c28775d0692d2b23be35b75e8dec7b4c7f90bba3e4146831f2e2ec",
+      "size": 7518725
     }
   }
 }
