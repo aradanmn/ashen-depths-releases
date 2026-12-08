@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.108",
+  "version": "0.1.0-alpha.109",
   "published": "2026-12-08",
-  "notes": "Memory shards and settlement upgrades can be authored: pickups in the world, scenery that appears as the story builds, and a journal that lists the road's quests and the found memories.",
+  "notes": "New fighting, step one (off by default; --combat2 or --seamless): poison, burn and slow on heroes; fire bursts, blight pools, healers and summoners; four new casters.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.108/ashen-depths-0.1.0-alpha.108-linux-aarch64.tar.gz",
-      "sha256": "e851457ffd66218d1279bb4e0ac887632dbb31e8da7fd3f2a1a342d0796253ce",
-      "size": 7468233
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.109/ashen-depths-0.1.0-alpha.109-linux-aarch64.tar.gz",
+      "sha256": "7ce33fe3182f422239cab62d76f1b695ad9dd190642c3d2c3edc42283e18f0b4",
+      "size": 7471644
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.108/ashen-depths-0.1.0-alpha.108-linux-x86_64.tar.gz",
-      "sha256": "1c0324f08bb68f5c1180a5a2e1e6993d4b937f7fc186a1d025d379f965efb7e2",
-      "size": 7732195
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.109/ashen-depths-0.1.0-alpha.109-linux-x86_64.tar.gz",
+      "sha256": "4378180b64108c1eeb5b075815cd707d10847646597528a1cae9f1c67e13499f",
+      "size": 7740327
     }
   }
 }
