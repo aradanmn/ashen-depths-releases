@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.107",
+  "version": "0.1.0-alpha.108",
   "published": "2026-12-08",
-  "notes": "Content gates: keys, switches and jail cells that shut a way until the story says it opens; every objective the story asked for now exists.",
+  "notes": "Memory shards and settlement upgrades can be authored: pickups in the world, scenery that appears as the story builds, and a journal that lists the road's quests and the found memories.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.107/ashen-depths-0.1.0-alpha.107-linux-aarch64.tar.gz",
-      "sha256": "7adf365ee46fade718cb63801a371f252aded71df38ac916da722c42a07e03e4",
-      "size": 7457306
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.108/ashen-depths-0.1.0-alpha.108-linux-aarch64.tar.gz",
+      "sha256": "e851457ffd66218d1279bb4e0ac887632dbb31e8da7fd3f2a1a342d0796253ce",
+      "size": 7468233
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.107/ashen-depths-0.1.0-alpha.107-linux-x86_64.tar.gz",
-      "sha256": "498977401754c5c92423096df2bb9935801f16d5292bd731f2eb56e640f8bc03",
-      "size": 7722409
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.108/ashen-depths-0.1.0-alpha.108-linux-x86_64.tar.gz",
+      "sha256": "1c0324f08bb68f5c1180a5a2e1e6993d4b937f7fc186a1d025d379f965efb7e2",
+      "size": 7732195
     }
   }
 }
