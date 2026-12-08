@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.80",
+  "version": "0.1.0-alpha.81",
   "published": "2026-12-08",
-  "notes": "Art review: up/down now scrolls pages taller than the screen (houses, entrances); left/right still pages.",
+  "notes": "Object variants: crates, strongboxes, statues, stalagmites turned in quarter turns; dead trees, boulders, gravestones, bone heaps in four shapes each, picked by tile. New OBJECT VARIANTS page in ART REVIEW.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.80/ashen-depths-0.1.0-alpha.80-linux-aarch64.tar.gz",
-      "sha256": "c2b8c01ae190b46ecd67fad24b486efc911d9feb92eafb221886445493b506fb",
-      "size": 7242790
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.81/ashen-depths-0.1.0-alpha.81-linux-aarch64.tar.gz",
+      "sha256": "429dd0e0ec50964fc3d133d5a250f8c9b95e6a692292450c3d00a23da3cc6fe8",
+      "size": 7245901
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.80/ashen-depths-0.1.0-alpha.80-linux-x86_64.tar.gz",
-      "sha256": "5637669079e37b83b57a969efd476eee309db453b34532e0cf01f8c88b298354",
-      "size": 7489144
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.81/ashen-depths-0.1.0-alpha.81-linux-x86_64.tar.gz",
+      "sha256": "de19a2a6a126a3c75db88505c9d8b2280ce0c043aab177b87a61566c45e77959",
+      "size": 7493720
     }
   }
 }
