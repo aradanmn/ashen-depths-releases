@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.106",
+  "version": "0.1.0-alpha.107",
   "published": "2026-12-08",
-  "notes": "Escort quests: take a person to a place alive; they follow you and enemies beside them wear them down.",
+  "notes": "Content gates: keys, switches and jail cells that shut a way until the story says it opens; every objective the story asked for now exists.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.106/ashen-depths-0.1.0-alpha.106-linux-aarch64.tar.gz",
-      "sha256": "7e0b09085463834d48e2554ca4d2327faae6bf80ca7efc3db77e06c322ad57be",
-      "size": 7453920
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.107/ashen-depths-0.1.0-alpha.107-linux-aarch64.tar.gz",
+      "sha256": "7adf365ee46fade718cb63801a371f252aded71df38ac916da722c42a07e03e4",
+      "size": 7457306
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.106/ashen-depths-0.1.0-alpha.106-linux-x86_64.tar.gz",
-      "sha256": "e7ab8c8bb8e0bb99a90454824d9c7a75fbca02c2b6907a6c31a8485f51405dfc",
-      "size": 7718784
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.107/ashen-depths-0.1.0-alpha.107-linux-x86_64.tar.gz",
+      "sha256": "498977401754c5c92423096df2bb9935801f16d5292bd731f2eb56e640f8bc03",
+      "size": 7722409
     }
   }
 }
