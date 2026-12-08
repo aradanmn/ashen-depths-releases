@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.103",
+  "version": "0.1.0-alpha.104",
   "published": "2026-12-08",
-  "notes": "Story items and retrieve quests (herbs, ore, pages, a key), and named elites inside dungeons: the Wayrest Wellworks now has THE POISONER on its last floor, who drops the poisoned cask and Letter 4 and opens the Abbey causeway.",
+  "notes": "Branching scenes: multi-speaker conversations that start by themselves and let you choose (the Spark choice can now be written as data).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.103/ashen-depths-0.1.0-alpha.103-linux-aarch64.tar.gz",
-      "sha256": "e0a44a49e5c87f92360b0d1e2cabc2a50bb35d71fcd33d915bb6714eaa51d3d0",
-      "size": 7413210
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.104/ashen-depths-0.1.0-alpha.104-linux-aarch64.tar.gz",
+      "sha256": "cc19a19f5e05d53b2f4770783b36874890ef5667b0a090de50487a41fdf10b2d",
+      "size": 7438413
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.103/ashen-depths-0.1.0-alpha.103-linux-x86_64.tar.gz",
-      "sha256": "98ecd37b1036fd7546099f926fcee1672e463350651e60a42298e37acbae2b98",
-      "size": 7672881
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.104/ashen-depths-0.1.0-alpha.104-linux-x86_64.tar.gz",
+      "sha256": "ac719685ac234386badf634d36126a8c2061aa134a51e8288fcb7bb914ab63a4",
+      "size": 7701936
     }
   }
 }
