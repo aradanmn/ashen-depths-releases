@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.102",
+  "version": "0.1.0-alpha.103",
   "published": "2026-12-08",
-  "notes": "Content system: people can hand out quests (kill N, reach a place) that pay and set flags, counters that add up, named derived values, and guards that wait until provoked.",
+  "notes": "Story items and retrieve quests (herbs, ore, pages, a key), and named elites inside dungeons: the Wayrest Wellworks now has THE POISONER on its last floor, who drops the poisoned cask and Letter 4 and opens the Abbey causeway.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.102/ashen-depths-0.1.0-alpha.102-linux-aarch64.tar.gz",
-      "sha256": "205af0518ebb9c9592340e5dd866951239c715ca7ecd188deb7a3d85e82252e6",
-      "size": 7389502
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.103/ashen-depths-0.1.0-alpha.103-linux-aarch64.tar.gz",
+      "sha256": "e0a44a49e5c87f92360b0d1e2cabc2a50bb35d71fcd33d915bb6714eaa51d3d0",
+      "size": 7413210
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.102/ashen-depths-0.1.0-alpha.102-linux-x86_64.tar.gz",
-      "sha256": "1130cf3c02a78dfb0fc43c087c43d7bab408666a3ddc861508a27b4c900eaf05",
-      "size": 7647539
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.103/ashen-depths-0.1.0-alpha.103-linux-x86_64.tar.gz",
+      "sha256": "98ecd37b1036fd7546099f926fcee1672e463350651e60a42298e37acbae2b98",
+      "size": 7672881
     }
   }
 }
