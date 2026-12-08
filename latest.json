@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.99",
+  "version": "0.1.0-alpha.100",
   "published": "2026-12-08",
-  "notes": "The Hollow Mill tunnel: a pass-through from Gallows Heath to the Bone Quarry rim, entered first from the quarry end; the Heath end stays barred until Gallows Keep is done (seamless world).",
+  "notes": "Story flags and lit fires belong to the party now: in co-op the host's flags reach every player, so a soft lock opens for everyone together.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.99/ashen-depths-0.1.0-alpha.99-linux-aarch64.tar.gz",
-      "sha256": "58b82cf820509d7e7abe16ca12ac7c004cf463ed6bbb767dab6ff2fe5f7283be",
-      "size": 7330606
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.100/ashen-depths-0.1.0-alpha.100-linux-aarch64.tar.gz",
+      "sha256": "8c3208d1663a9be9115d4d9c46853fe8268bbcbc5c6489908e935ba2c31be491",
+      "size": 7331498
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.99/ashen-depths-0.1.0-alpha.99-linux-x86_64.tar.gz",
-      "sha256": "6e527ec615156e0e474206a8581a214b41bd3589f387d694120fa14901413ff1",
-      "size": 7578726
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.100/ashen-depths-0.1.0-alpha.100-linux-x86_64.tar.gz",
+      "sha256": "4b99318ca8b53a65ec40c64623cba13b3181f585ab3000720beddd0d7a294589",
+      "size": 7578993
     }
   }
 }
