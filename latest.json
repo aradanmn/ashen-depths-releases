@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.72",
-  "published": "2026-12-07",
-  "notes": "Caves: the cave entrance is now a smooth rock mound with a stairwell cut into it (steps down to a dark doorway, stalagmites beside it) instead of a full door. The keep-out zone behind every open-area entrance is much bigger (solid rock up to seven tiles back), so you cannot walk behind it. The first dungeon, entered by the cave, is now THE SODDEN CAVES: mud floors with puddles, boulder walls, stalagmite columns and stalagmite furnishings, not cobblestones. Dungeon looks now follow the entrance: cave, ruined cellars, crypt, hollow hall.",
+  "version": "0.1.0-alpha.73",
+  "published": "2026-12-08",
+  "notes": "The side chapel is now THE CRACKED CHAPEL and stands on dry ground (the pond is gone): Act I has no water.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.72/ashen-depths-0.1.0-alpha.72-linux-aarch64.tar.gz",
-      "sha256": "2465c541c9a34c3100f9583049e632ab7311a79d68a14a784d8fb823586df2cb",
-      "size": 7134361
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.73/ashen-depths-0.1.0-alpha.73-linux-aarch64.tar.gz",
+      "sha256": "e749f1e45db6ac8fdf100e50984332a7f67f8dbc28b5870d12cc8ff62141bd2b",
+      "size": 7152339
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.72/ashen-depths-0.1.0-alpha.72-linux-x86_64.tar.gz",
-      "sha256": "3b9bacd79fc5591202d4f903649d1babef119aaeb351e62a00987b156a1df4b1",
-      "size": 7372014
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.73/ashen-depths-0.1.0-alpha.73-linux-x86_64.tar.gz",
+      "sha256": "6a24065c000d452a03947a03100dacdebeda970943e2014c6df62718bdc3160b",
+      "size": 7388871
     }
   }
 }
