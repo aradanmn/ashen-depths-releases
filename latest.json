@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.121",
+  "version": "0.1.0-alpha.122",
   "published": "2026-12-08",
-  "notes": "New title menu (MULTIPLAYER preview, EXTRAS), host/join/lobby preview screens, reworked in-game overlay (party panel, quest tracker, boss bar, status icons), redrawn Weeping Barrow and a real Marchmont Manor, dark ground patches fixed (unseen tiles in the lee of rocks and trees), dialogue names gold and speech white, the quest giver speaks only for himself and the Chronicler gives the opening.",
+  "notes": "Characters are now 3D meshes rendered in eight real directions: weapons and shields are hidden by the body when they are on the far side and drawn in front when near, for the heroes and shield bearers; other figures use five rendered views.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.121/ashen-depths-0.1.0-alpha.121-linux-aarch64.tar.gz",
-      "sha256": "d79740090f81239c6c5d952e0a24cde55f042bd62bb23c9caca2f0e4ce7c5fcf",
-      "size": 2923569
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.122/ashen-depths-0.1.0-alpha.122-linux-aarch64.tar.gz",
+      "sha256": "94e9bf2202561df4533bc4138f4a87de7ee1e044ca136be12f7a7a7ed289497e",
+      "size": 2955080
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.121/ashen-depths-0.1.0-alpha.121-linux-x86_64.tar.gz",
-      "sha256": "11b0a2643b96034cd6dd15266210fb5135faae2ca7dbac0ce0be83ffb3f148aa",
-      "size": 3203958
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.122/ashen-depths-0.1.0-alpha.122-linux-x86_64.tar.gz",
+      "sha256": "415b4d5800b57dd1439a2698c6f7d0806d1f43b48f81a2c1f2b701242c0cba6b",
+      "size": 3237707
     }
   }
 }
