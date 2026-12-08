@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.122",
+  "version": "0.1.0-alpha.123",
   "published": "2026-12-08",
-  "notes": "Characters are now 3D meshes rendered in eight real directions: weapons and shields are hidden by the body when they are on the far side and drawn in front when near, for the heroes and shield bearers; other figures use five rendered views.",
+  "notes": "Play log: every area line now records the build and whether the new fighting and story world were on at that moment (they were logged once at start-up, and the build was blank), so logs from mixed sessions can be told apart.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.122/ashen-depths-0.1.0-alpha.122-linux-aarch64.tar.gz",
-      "sha256": "94e9bf2202561df4533bc4138f4a87de7ee1e044ca136be12f7a7a7ed289497e",
-      "size": 2955080
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.123/ashen-depths-0.1.0-alpha.123-linux-aarch64.tar.gz",
+      "sha256": "eaf28b8277a91d0b835960c72b6fcaeece91e90ad4a30a7de950d7504212111b",
+      "size": 2953641
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.122/ashen-depths-0.1.0-alpha.122-linux-x86_64.tar.gz",
-      "sha256": "415b4d5800b57dd1439a2698c6f7d0806d1f43b48f81a2c1f2b701242c0cba6b",
-      "size": 3237707
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.123/ashen-depths-0.1.0-alpha.123-linux-x86_64.tar.gz",
+      "sha256": "ff20158924d5031cef04f9eea756aa895474b7b492008884172c31c978527573",
+      "size": 3237763
     }
   }
 }
