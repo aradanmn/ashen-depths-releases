@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.77",
+  "version": "0.1.0-alpha.78",
   "published": "2026-12-08",
-  "notes": "Behind the scenes, off by default: the first layers of the seamless world (one continuous map per act, the first five Act I regions, matching gaps between regions, a monster activation radius). Nothing changes in the normal game. Dev switches: --seamless, --act 1.",
+  "notes": "Behind the scenes, still off by default: doors that lead somewhere (act maps), Marchmont Manor as a pass-through building (front door on the grounds, rear door into Wicksford, cellar stairs to the Buried Cellars), doors to the first dungeon and the Cracked Chapel. Try with --act 1.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.77/ashen-depths-0.1.0-alpha.77-linux-aarch64.tar.gz",
-      "sha256": "31e21af0cfe9cd515d3f7be61a79191d0f631a7e3dc736a057356d596e1b84c8",
-      "size": 7215765
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.78/ashen-depths-0.1.0-alpha.78-linux-aarch64.tar.gz",
+      "sha256": "fad1fa27ee8aaa325d65a9f6616e95a0fcfc330c0181d98e385d05e77cac66b5",
+      "size": 7226054
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.77/ashen-depths-0.1.0-alpha.77-linux-x86_64.tar.gz",
-      "sha256": "bd1527d5e010a9f4fd4fa685e0526ab835acc1b86c6d5ababdb7b918b20b6e2b",
-      "size": 7464555
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.78/ashen-depths-0.1.0-alpha.78-linux-x86_64.tar.gz",
+      "sha256": "79c53d50b60d50792d48d22d750891c91795b15c8306795e821eea7a9532b69b",
+      "size": 7470005
     }
   }
 }
