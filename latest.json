@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.86",
+  "version": "0.1.0-alpha.87",
   "published": "2026-12-08",
-  "notes": "Village house generator: Wicksford has six cottages; Cinder Row burnt, Greywick stone and slate, Fenwatch plank variants ready; unexplored houses no longer draw as black blocks; art review pages for each settlement.",
+  "notes": "Fog reworked: open areas now show 15 tiles around you and fade into fog with distance, so the map no longer draws in as you walk. Dungeons re-keyed to the approved Act I and II table (names, entrances, looks) with a new culvert arch entrance.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.86/ashen-depths-0.1.0-alpha.86-linux-aarch64.tar.gz",
-      "sha256": "1bb61ee465f376fd57e77a6261ad213248a205f2d842c3d13036c981b5a7bb3b",
-      "size": 7264473
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.87/ashen-depths-0.1.0-alpha.87-linux-aarch64.tar.gz",
+      "sha256": "056a95139fbec4f11c698755f0bf5773fcff1f90f981301c418c358c3cc1f96b",
+      "size": 7267639
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.86/ashen-depths-0.1.0-alpha.86-linux-x86_64.tar.gz",
-      "sha256": "51d33cf867b27b11c79da254b58e8d2e57bb7d3abbdfb2d52383ed27477a6d05",
-      "size": 7512389
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.87/ashen-depths-0.1.0-alpha.87-linux-x86_64.tar.gz",
+      "sha256": "70f5571e24a4e8ea571fcb9809d9357dced8ae4b0ffa50676983bdd25156aadb",
+      "size": 7515817
     }
   }
 }
