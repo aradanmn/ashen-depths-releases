@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.91",
+  "version": "0.1.0-alpha.92",
   "published": "2026-12-08",
-  "notes": "Seamless world: all ten areas of Act I and all ten of Act II are in (flagged off): doors to every chapter and side dungeon, the road from Act I into Act II, village houses for Wicksford, Cinder Row, Greywick and Fenwatch, the Wayrest camp, soft-lock barriers drawn on the road.",
+  "notes": "Soft locks are real: the Gallows Heath checkpoint, the Moss Barrow ward wall and the Abbey Causeway checkpoint stay shut until their chapter is done (seamless world, flagged off). Story flags and conditions added. Per-region waypoints. Monsters get tougher along each act's road.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.91/ashen-depths-0.1.0-alpha.91-linux-aarch64.tar.gz",
-      "sha256": "6ffb10ee2f86148e3eef0e6a085d408907c70489c3440e738911f4f7338970be",
-      "size": 7281608
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.92/ashen-depths-0.1.0-alpha.92-linux-aarch64.tar.gz",
+      "sha256": "e6f2bf469d6668a0ecdae0ff37f4fef8cf2831a5372bc9b02e2f8e71d6bd429b",
+      "size": 7304327
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.91/ashen-depths-0.1.0-alpha.91-linux-x86_64.tar.gz",
-      "sha256": "e3b44feab5ef672f0a964d6e76753874756ad220605fb4fdd2047daf10cd01d9",
-      "size": 7526297
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.92/ashen-depths-0.1.0-alpha.92-linux-x86_64.tar.gz",
+      "sha256": "4f732d6a8784084d250d30791e3d94eb9b0d06fa135d4a53767597bfc3af85be",
+      "size": 7552397
     }
   }
 }
