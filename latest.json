@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.79",
+  "version": "0.1.0-alpha.80",
   "published": "2026-12-08",
-  "notes": "Art review screen: title menu, ART REVIEW pages through every sprite category enlarged and labelled (left/right to page, back to exit).",
+  "notes": "Art review: up/down now scrolls pages taller than the screen (houses, entrances); left/right still pages.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.79/ashen-depths-0.1.0-alpha.79-linux-aarch64.tar.gz",
-      "sha256": "833c4f5429dc0417df60da3fa504b3adc496c36af8b73445b0e41edae3bd604d",
-      "size": 7242210
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.80/ashen-depths-0.1.0-alpha.80-linux-aarch64.tar.gz",
+      "sha256": "c2b8c01ae190b46ecd67fad24b486efc911d9feb92eafb221886445493b506fb",
+      "size": 7242790
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.79/ashen-depths-0.1.0-alpha.79-linux-x86_64.tar.gz",
-      "sha256": "428c5a1cc87310ebe7d21a2cd60039b28f1c3c929d6db6fd33011b3d65ea3d06",
-      "size": 7488023
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.80/ashen-depths-0.1.0-alpha.80-linux-x86_64.tar.gz",
+      "sha256": "5637669079e37b83b57a969efd476eee309db453b34532e0cf01f8c88b298354",
+      "size": 7489144
     }
   }
 }
