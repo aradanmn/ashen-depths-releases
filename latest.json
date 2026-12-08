@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.125",
+  "version": "0.1.0-alpha.126",
   "published": "2026-12-08",
-  "notes": "Monsters no longer get stuck at the corner of trees, rocks, graves and other objects, or press against water while they can see you; a monster wedged inside a solid tile is lifted out.",
+  "notes": "Chapters 1 to 8 now have authored main quests from the story (slay the Snuffer, retrieve the apprentice's token and Ysolde's ledger, Grimtooth, the ward-stone shrine, 8 hollow soldiers, the Poisoner, the Abbot), plus the Barrow Bell side quest content; story elites double as quest targets.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.125/ashen-depths-0.1.0-alpha.125-linux-aarch64.tar.gz",
-      "sha256": "9de37de7bf028247544ad3ec477f9cd1d5db3a357f6f543aad14596a0db513ad",
-      "size": 2972390
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.126/ashen-depths-0.1.0-alpha.126-linux-aarch64.tar.gz",
+      "sha256": "9123a1917422a71103ffb3a077677a9196763875278cd3ddc09a56885f3f55c5",
+      "size": 2981279
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.125/ashen-depths-0.1.0-alpha.125-linux-x86_64.tar.gz",
-      "sha256": "a31f08a915fd5365cc3d6fa367f82e69e05ec0e964c3ae5d5d606b97e7bb31ee",
-      "size": 3254695
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.126/ashen-depths-0.1.0-alpha.126-linux-x86_64.tar.gz",
+      "sha256": "2ccc141832068ab6f41ec12f03874c344fb0c60b684818fdb10bd3819582f374",
+      "size": 3265024
     }
   }
 }
