@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.95",
+  "version": "0.1.0-alpha.96",
   "published": "2026-12-08",
-  "notes": "Story icons: quest, letter, Spark, Lantern states, faction emblems, memory shard, locked-way hint, settlement upgrade pieces (art review).",
+  "notes": "Flooded dungeons: the Culvert of Carts, Wayrest Wellworks and Drowned Abbey now have marsh floors and deep ponds in their rooms. The dungeon name no longer shows twice.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.95/ashen-depths-0.1.0-alpha.95-linux-aarch64.tar.gz",
-      "sha256": "73c064efba94a93b13c0b538e732b2410739d24b1114dc04c51dfaab1eed23e6",
-      "size": 7321255
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.96/ashen-depths-0.1.0-alpha.96-linux-aarch64.tar.gz",
+      "sha256": "5547c776faf33cbd4047d8dcd501c2e4cfab85b33e979164d9a6b38bfb839b2c",
+      "size": 7322353
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.95/ashen-depths-0.1.0-alpha.95-linux-x86_64.tar.gz",
-      "sha256": "a90758eb7d1d097eeca943f371e11696d5e3f4ee30c78c16859441e7232c9bad",
-      "size": 7570041
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.96/ashen-depths-0.1.0-alpha.96-linux-x86_64.tar.gz",
+      "sha256": "89cbe256be257f41a0c33ddbb92fc2966056a2e37dca90f507ad9f023660a254",
+      "size": 7570271
     }
   }
 }
