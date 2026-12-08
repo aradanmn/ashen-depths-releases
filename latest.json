@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.104",
+  "version": "0.1.0-alpha.105",
   "published": "2026-12-08",
-  "notes": "Branching scenes: multi-speaker conversations that start by themselves and let you choose (the Spark choice can now be written as data).",
+  "notes": "Defend-a-point quests: hold a Lantern through waves; a held Lantern is relit, a fallen one goes dark. The story's content can now change without breaking the engine's tests.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.104/ashen-depths-0.1.0-alpha.104-linux-aarch64.tar.gz",
-      "sha256": "cc19a19f5e05d53b2f4770783b36874890ef5667b0a090de50487a41fdf10b2d",
-      "size": 7438413
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.105/ashen-depths-0.1.0-alpha.105-linux-aarch64.tar.gz",
+      "sha256": "b0b2c33e31936084e72b3944569ee1be7ccdf28b9828bdebc356258d26236313",
+      "size": 7447702
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.104/ashen-depths-0.1.0-alpha.104-linux-x86_64.tar.gz",
-      "sha256": "ac719685ac234386badf634d36126a8c2061aa134a51e8288fcb7bb914ab63a4",
-      "size": 7701936
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.105/ashen-depths-0.1.0-alpha.105-linux-x86_64.tar.gz",
+      "sha256": "c386945bdf9630a79a18e09bd7a455c8d2bfc263b191f2ed85ab456f286f43a9",
+      "size": 7714181
     }
   }
 }
