@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.114",
+  "version": "0.1.0-alpha.115",
   "published": "2026-12-08",
-  "notes": "Play log: on by default, PLAY LOG on/off switch in the TEST MENU, EXPORT PLAY LOG row (dated file in Downloads) and a playlogs/ folder for uploading logs to GitHub.",
+  "notes": "Hero creation screen: class list (three planned classes shown greyed), big portrait, look, a name (typed or rolled), BEGIN. The hero's name is saved and shown in the HUD.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.114/ashen-depths-0.1.0-alpha.114-linux-aarch64.tar.gz",
-      "sha256": "d0b28167206d9c2fd1de27894da76493d56b50419e09e8193fea9b59992762cd",
-      "size": 2865792
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.115/ashen-depths-0.1.0-alpha.115-linux-aarch64.tar.gz",
+      "sha256": "8bb949bb04f2e276798320b128d6598a614c5f57036c74c5950d6d9c152bd909",
+      "size": 2872741
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.114/ashen-depths-0.1.0-alpha.114-linux-x86_64.tar.gz",
-      "sha256": "f0f3d89e10df456a5fa949c317779c0412f39662531899b5ac40da031f437984",
-      "size": 3141879
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.115/ashen-depths-0.1.0-alpha.115-linux-x86_64.tar.gz",
+      "sha256": "b42da6d9e9c9b1e8ea6e8aaf777be9082673c74f12d8ef9744db4495b2ef1f84",
+      "size": 3148841
     }
   }
 }
