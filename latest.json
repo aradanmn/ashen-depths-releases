@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.110",
+  "version": "0.1.0-alpha.111",
   "published": "2026-12-08",
-  "notes": "New fighting, step two (off by default; --combat2 or --seamless): packs press in turns and back off, archers and casters keep range and take cover between shots, soldiers screen casters, healers and summoners stay behind.",
+  "notes": "New fighting, step three (off by default; --combat2 or --seamless): boss battles as scripts; Grimtooth calls his men to shield him, the Abbot burns the ground; phases, enrage, pools, novas.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.110/ashen-depths-0.1.0-alpha.110-linux-aarch64.tar.gz",
-      "sha256": "d7240860f83c2928aa36c63b78aea0707092f30dff86b96cb5b3337792421901",
-      "size": 7478967
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.111/ashen-depths-0.1.0-alpha.111-linux-aarch64.tar.gz",
+      "sha256": "095d4256a9176334aad73c42b26c1d367273ae5c97955367bcb9f88be35f7ff1",
+      "size": 7501454
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.110/ashen-depths-0.1.0-alpha.110-linux-x86_64.tar.gz",
-      "sha256": "39aa427696279bcd70f76bdc42b329e45613e94046a06ed28d9c28e64faf7a38",
-      "size": 7747649
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.111/ashen-depths-0.1.0-alpha.111-linux-x86_64.tar.gz",
+      "sha256": "f0b78f1613049bf814d7cd9db2c5eb103fb9227c3158f3374f46c2e283c44bec",
+      "size": 7773949
     }
   }
 }
