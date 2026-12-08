@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.81",
+  "version": "0.1.0-alpha.82",
   "published": "2026-12-08",
-  "notes": "Object variants: crates, strongboxes, statues, stalagmites turned in quarter turns; dead trees, boulders, gravestones, bone heaps in four shapes each, picked by tile. New OBJECT VARIANTS page in ART REVIEW.",
+  "notes": "Object variants grow: barrels, crates, strongboxes, benches, herb beds, urns, statues, boulders, gravestones, bone heaps, stalagmites, dead trees now come in 8 looks (turned, reseeded, recoloured, with moss/cracks/soot/blood decals), picked by tile.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.81/ashen-depths-0.1.0-alpha.81-linux-aarch64.tar.gz",
-      "sha256": "429dd0e0ec50964fc3d133d5a250f8c9b95e6a692292450c3d00a23da3cc6fe8",
-      "size": 7245901
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.82/ashen-depths-0.1.0-alpha.82-linux-aarch64.tar.gz",
+      "sha256": "c63b037e8ceb087b4e161c59f383e79701b6e854db624b766d65010c6fb94ec4",
+      "size": 7248908
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.81/ashen-depths-0.1.0-alpha.81-linux-x86_64.tar.gz",
-      "sha256": "de19a2a6a126a3c75db88505c9d8b2280ce0c043aab177b87a61566c45e77959",
-      "size": 7493720
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.82/ashen-depths-0.1.0-alpha.82-linux-x86_64.tar.gz",
+      "sha256": "a3cae671d96fd2d718f63bc5267ce44a3638f367f161ca2f81882ee5ba277790",
+      "size": 7498340
     }
   }
 }
