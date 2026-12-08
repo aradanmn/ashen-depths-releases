@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.105",
+  "version": "0.1.0-alpha.106",
   "published": "2026-12-08",
-  "notes": "Defend-a-point quests: hold a Lantern through waves; a held Lantern is relit, a fallen one goes dark. The story's content can now change without breaking the engine's tests.",
+  "notes": "Escort quests: take a person to a place alive; they follow you and enemies beside them wear them down.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.105/ashen-depths-0.1.0-alpha.105-linux-aarch64.tar.gz",
-      "sha256": "b0b2c33e31936084e72b3944569ee1be7ccdf28b9828bdebc356258d26236313",
-      "size": 7447702
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.106/ashen-depths-0.1.0-alpha.106-linux-aarch64.tar.gz",
+      "sha256": "7e0b09085463834d48e2554ca4d2327faae6bf80ca7efc3db77e06c322ad57be",
+      "size": 7453920
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.105/ashen-depths-0.1.0-alpha.105-linux-x86_64.tar.gz",
-      "sha256": "c386945bdf9630a79a18e09bd7a455c8d2bfc263b191f2ed85ab456f286f43a9",
-      "size": 7714181
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.106/ashen-depths-0.1.0-alpha.106-linux-x86_64.tar.gz",
+      "sha256": "e7ab8c8bb8e0bb99a90454824d9c7a75fbca02c2b6907a6c31a8485f51405dfc",
+      "size": 7718784
     }
   }
 }
