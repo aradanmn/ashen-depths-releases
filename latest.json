@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.76",
+  "version": "0.1.0-alpha.77",
   "published": "2026-12-08",
-  "notes": "Behind the scenes: every area has a stable ID, waypoints are a set of IDs instead of a 32-bit mask, and old saves are migrated. (If a Continue from an old save misbehaves, tell me.)",
+  "notes": "Behind the scenes, off by default: the first layers of the seamless world (one continuous map per act, the first five Act I regions, matching gaps between regions, a monster activation radius). Nothing changes in the normal game. Dev switches: --seamless, --act 1.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.76/ashen-depths-0.1.0-alpha.76-linux-aarch64.tar.gz",
-      "sha256": "ae8f30d39028cd0139862de276733d574961bc214cd47b266de264dd7d0f37b9",
-      "size": 7194737
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.77/ashen-depths-0.1.0-alpha.77-linux-aarch64.tar.gz",
+      "sha256": "31e21af0cfe9cd515d3f7be61a79191d0f631a7e3dc736a057356d596e1b84c8",
+      "size": 7215765
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.76/ashen-depths-0.1.0-alpha.76-linux-x86_64.tar.gz",
-      "sha256": "67b3aeffeedd261c4eef886ef05e5ee1b2d2ad592c37687ce007be48fa254d23",
-      "size": 7441182
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.77/ashen-depths-0.1.0-alpha.77-linux-x86_64.tar.gz",
+      "sha256": "bd1527d5e010a9f4fd4fa685e0526ab835acc1b86c6d5ababdb7b918b20b6e2b",
+      "size": 7464555
     }
   }
 }
