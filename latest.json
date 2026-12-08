@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.90",
+  "version": "0.1.0-alpha.91",
   "published": "2026-12-08",
-  "notes": "Chapter One set dressing: the Lantern in three states, tents, wagons, scarecrow, ward-stone, crown waystone, Hollow checkpoint and ward wall (art review pages).",
+  "notes": "Seamless world: all ten areas of Act I and all ten of Act II are in (flagged off): doors to every chapter and side dungeon, the road from Act I into Act II, village houses for Wicksford, Cinder Row, Greywick and Fenwatch, the Wayrest camp, soft-lock barriers drawn on the road.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.90/ashen-depths-0.1.0-alpha.90-linux-aarch64.tar.gz",
-      "sha256": "babaf518db42d0356405b9e6bda04d2766c7ac01aa778a0eeceab38e90762e44",
-      "size": 7277107
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.91/ashen-depths-0.1.0-alpha.91-linux-aarch64.tar.gz",
+      "sha256": "6ffb10ee2f86148e3eef0e6a085d408907c70489c3440e738911f4f7338970be",
+      "size": 7281608
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.90/ashen-depths-0.1.0-alpha.90-linux-x86_64.tar.gz",
-      "sha256": "f2c202a0f94b7da9a7c20410ba988bf17578ce805251cac25f905eaa5177c59b",
-      "size": 7523841
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.91/ashen-depths-0.1.0-alpha.91-linux-x86_64.tar.gz",
+      "sha256": "e3b44feab5ef672f0a964d6e76753874756ad220605fb4fdd2047daf10cd01d9",
+      "size": 7526297
     }
   }
 }
