@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.74",
+  "version": "0.1.0-alpha.75",
   "published": "2026-12-08",
-  "notes": "Behind the scenes only (no change you should see): the rules about areas (what is below, above, where you arrive, the look, waypoints, prompts) now live in one place. Includes the merged co-op groundwork and network crate (single player unchanged).",
+  "notes": "Behind the scenes (nothing you should see): travelling between areas now keeps the whole session (hero, party, campaign, loot mode, visited areas) by construction instead of copying a hand-picked list across, which removes a class of bugs.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.74/ashen-depths-0.1.0-alpha.74-linux-aarch64.tar.gz",
-      "sha256": "8c96d5479c0dc35371317fab298242105c5fb6c11aafb88573f59b3e6b401545",
-      "size": 7166552
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.75/ashen-depths-0.1.0-alpha.75-linux-aarch64.tar.gz",
+      "sha256": "ff57286aaa609c05055d6305dd2195b826b98d53a5165f1e80ec59f5018ccb25",
+      "size": 7179043
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.74/ashen-depths-0.1.0-alpha.74-linux-x86_64.tar.gz",
-      "sha256": "febbdf7ae4d06e939bcd62c0e23205eabc86d62900eb8b76138d48fdd3186ef7",
-      "size": 7406954
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.75/ashen-depths-0.1.0-alpha.75-linux-x86_64.tar.gz",
+      "sha256": "54b1e8be84ccdbe1b66389f60e5bb9fb926df4d62e32f964f7c1768e2525c517",
+      "size": 7421161
     }
   }
 }
