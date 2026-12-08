@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.92",
+  "version": "0.1.0-alpha.93",
   "published": "2026-12-08",
-  "notes": "Soft locks are real: the Gallows Heath checkpoint, the Moss Barrow ward wall and the Abbey Causeway checkpoint stay shut until their chapter is done (seamless world, flagged off). Story flags and conditions added. Per-region waypoints. Monsters get tougher along each act's road.",
+  "notes": "Soft locks now follow the story's table: Ashen Road checkpoint, tribute gate (pay, fight or sneak flags), Cinder Row bridge, Glade fork ward walls, flooded Sunken Road, Abbey Causeway; doors for the manor's rear, the ash storm and the well-house say why they are shut. New broken-bridge barrier.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.92/ashen-depths-0.1.0-alpha.92-linux-aarch64.tar.gz",
-      "sha256": "e6f2bf469d6668a0ecdae0ff37f4fef8cf2831a5372bc9b02e2f8e71d6bd429b",
-      "size": 7304327
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.93/ashen-depths-0.1.0-alpha.93-linux-aarch64.tar.gz",
+      "sha256": "d242b8a21e9f97995e0d1251ed28468c99bd12d5d24ddeae98b8516e26949f4e",
+      "size": 7308518
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.92/ashen-depths-0.1.0-alpha.92-linux-x86_64.tar.gz",
-      "sha256": "4f732d6a8784084d250d30791e3d94eb9b0d06fa135d4a53767597bfc3af85be",
-      "size": 7552397
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.93/ashen-depths-0.1.0-alpha.93-linux-x86_64.tar.gz",
+      "sha256": "fd76d37ccc6c4c0fd0174670d210526cf96f170d793c99816065f72f47b3ee60",
+      "size": 7558687
     }
   }
 }
