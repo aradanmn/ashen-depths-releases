@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.98",
+  "version": "0.1.0-alpha.99",
   "published": "2026-12-08",
-  "notes": "Story bosses: with the seamless world on, chapter 4's boss is Grimtooth and chapter 8's is the Abbot Beneath (own figures; the Abbot calls the drowned and spectres). Build containers are named.",
+  "notes": "The Hollow Mill tunnel: a pass-through from Gallows Heath to the Bone Quarry rim, entered first from the quarry end; the Heath end stays barred until Gallows Keep is done (seamless world).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.98/ashen-depths-0.1.0-alpha.98-linux-aarch64.tar.gz",
-      "sha256": "f2ae613730a32aa61a68072b0dc074a39de5be4acf43dd931b68e019151dc990",
-      "size": 7326303
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.99/ashen-depths-0.1.0-alpha.99-linux-aarch64.tar.gz",
+      "sha256": "58b82cf820509d7e7abe16ca12ac7c004cf463ed6bbb767dab6ff2fe5f7283be",
+      "size": 7330606
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.98/ashen-depths-0.1.0-alpha.98-linux-x86_64.tar.gz",
-      "sha256": "94fe68202eafab1af5dae4d06b5d4a0d8077a827a3ff59fd745ba6e371c8aa7e",
-      "size": 7575641
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.99/ashen-depths-0.1.0-alpha.99-linux-x86_64.tar.gz",
+      "sha256": "6e527ec615156e0e474206a8581a214b41bd3589f387d694120fa14901413ff1",
+      "size": 7578726
     }
   }
 }
