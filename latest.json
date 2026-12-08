@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.100",
+  "version": "0.1.0-alpha.101",
   "published": "2026-12-08",
-  "notes": "Story flags and lit fires belong to the party now: in co-op the host's flags reach every player, so a soft lock opens for everyone together.",
+  "notes": "Story content as data: the tribute gate now works (pay the captain, kill the guards, or free the prisoner), with choices in the talk box; content lives in a checked JSON file the story can extend.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.100/ashen-depths-0.1.0-alpha.100-linux-aarch64.tar.gz",
-      "sha256": "8c3208d1663a9be9115d4d9c46853fe8268bbcbc5c6489908e935ba2c31be491",
-      "size": 7331498
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.101/ashen-depths-0.1.0-alpha.101-linux-aarch64.tar.gz",
+      "sha256": "69dd66779b03206f19733750ac1df8e8151fb9222ca435e7552cbb3ddb38b32a",
+      "size": 7357789
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.100/ashen-depths-0.1.0-alpha.100-linux-x86_64.tar.gz",
-      "sha256": "4b99318ca8b53a65ec40c64623cba13b3181f585ab3000720beddd0d7a294589",
-      "size": 7578993
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.101/ashen-depths-0.1.0-alpha.101-linux-x86_64.tar.gz",
+      "sha256": "f7a164652108f90a52c111ff243b6c5b72bdf32331a859c9cad55ccacb4268c6",
+      "size": 7610679
     }
   }
 }
