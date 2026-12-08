@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.101",
+  "version": "0.1.0-alpha.102",
   "published": "2026-12-08",
-  "notes": "Story content as data: the tribute gate now works (pay the captain, kill the guards, or free the prisoner), with choices in the talk box; content lives in a checked JSON file the story can extend.",
+  "notes": "Content system: people can hand out quests (kill N, reach a place) that pay and set flags, counters that add up, named derived values, and guards that wait until provoked.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.101/ashen-depths-0.1.0-alpha.101-linux-aarch64.tar.gz",
-      "sha256": "69dd66779b03206f19733750ac1df8e8151fb9222ca435e7552cbb3ddb38b32a",
-      "size": 7357789
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.102/ashen-depths-0.1.0-alpha.102-linux-aarch64.tar.gz",
+      "sha256": "205af0518ebb9c9592340e5dd866951239c715ca7ecd188deb7a3d85e82252e6",
+      "size": 7389502
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.101/ashen-depths-0.1.0-alpha.101-linux-x86_64.tar.gz",
-      "sha256": "f7a164652108f90a52c111ff243b6c5b72bdf32331a859c9cad55ccacb4268c6",
-      "size": 7610679
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.102/ashen-depths-0.1.0-alpha.102-linux-x86_64.tar.gz",
+      "sha256": "1130cf3c02a78dfb0fc43c087c43d7bab408666a3ddc861508a27b4c900eaf05",
+      "size": 7647539
     }
   }
 }
