@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.123",
+  "version": "0.1.0-alpha.124",
   "published": "2026-12-08",
-  "notes": "Play log: every area line now records the build and whether the new fighting and story world were on at that moment (they were logged once at start-up, and the build was blank), so logs from mixed sessions can be told apart.",
+  "notes": "The story's own campaign now starts every new game (the old Ember Oath pack is only reachable by flag); Ysolde the Chronicler gives the opening and sends you to Old Bram; chapters 1 to 4 are given by Bram, Graeme, Ysolde and Mother Sera, each speaking only their own lines.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.123/ashen-depths-0.1.0-alpha.123-linux-aarch64.tar.gz",
-      "sha256": "eaf28b8277a91d0b835960c72b6fcaeece91e90ad4a30a7de950d7504212111b",
-      "size": 2953641
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.124/ashen-depths-0.1.0-alpha.124-linux-aarch64.tar.gz",
+      "sha256": "2cfa8b7b083a5b34f37f88f79b87bd8b10c2d38d193bffa5119e7e5383ed3904",
+      "size": 2970888
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.123/ashen-depths-0.1.0-alpha.123-linux-x86_64.tar.gz",
-      "sha256": "ff20158924d5031cef04f9eea756aa895474b7b492008884172c31c978527573",
-      "size": 3237763
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.124/ashen-depths-0.1.0-alpha.124-linux-x86_64.tar.gz",
+      "sha256": "9de9f55409cb790e7dcc28c9563424d37cb6f3505f887951e67f9a6c3dd4324d",
+      "size": 3252863
     }
   }
 }
