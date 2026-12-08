@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.97",
+  "version": "0.1.0-alpha.98",
   "published": "2026-12-08",
-  "notes": "Act map regions get their own dressing: the crown waystone, scarecrows, standing stones, bone heaps, ward-stones; Act II's wet end gets marsh and deep ponds (seamless world, flagged off).",
+  "notes": "Story bosses: with the seamless world on, chapter 4's boss is Grimtooth and chapter 8's is the Abbot Beneath (own figures; the Abbot calls the drowned and spectres). Build containers are named.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.97/ashen-depths-0.1.0-alpha.97-linux-aarch64.tar.gz",
-      "sha256": "3510c7318ac13421d0842b68455eb826879c693758f74e92b09b5da13871463b",
-      "size": 7325948
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.98/ashen-depths-0.1.0-alpha.98-linux-aarch64.tar.gz",
+      "sha256": "f2ae613730a32aa61a68072b0dc074a39de5be4acf43dd931b68e019151dc990",
+      "size": 7326303
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.97/ashen-depths-0.1.0-alpha.97-linux-x86_64.tar.gz",
-      "sha256": "44141e5f40cf40c6ed0fda9ff7502081ba89a4217d53d1d96a1ff8fa890c2121",
-      "size": 7573163
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.98/ashen-depths-0.1.0-alpha.98-linux-x86_64.tar.gz",
+      "sha256": "94fe68202eafab1af5dae4d06b5d4a0d8077a827a3ff59fd745ba6e371c8aa7e",
+      "size": 7575641
     }
   }
 }
