@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.84",
+  "version": "0.1.0-alpha.85",
   "published": "2026-12-08",
-  "notes": "Fog of war is now drifting fog: soft puffs gather over unexplored ground near what you know and thin into the dark, instead of hard black squares.",
+  "notes": "Sprite atlas grows on demand and is trimmed to what is used (17 MB instead of a fixed oversized sheet); startup prints its size.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.84/ashen-depths-0.1.0-alpha.84-linux-aarch64.tar.gz",
-      "sha256": "9d4ebb7f6f6ea87fa1d701d41a6ccae2eca2a516c6fda8ea81eda64afe2b0781",
-      "size": 7254872
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.85/ashen-depths-0.1.0-alpha.85-linux-aarch64.tar.gz",
+      "sha256": "bf6f364548accb0e081454eb0844ee78943edcfbce13ce114baddb4457c0b2c9",
+      "size": 7254141
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.84/ashen-depths-0.1.0-alpha.84-linux-x86_64.tar.gz",
-      "sha256": "154d4e2d08968ff8ff5b8ff9d25e1b5a8f82d10d8a4c508c2a00063d0abc9791",
-      "size": 7501393
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.85/ashen-depths-0.1.0-alpha.85-linux-x86_64.tar.gz",
+      "sha256": "4af606a912729dc47f6ff1ecb221bbe41b2a4f9ab90f859159cc450585e1b1ce",
+      "size": 7501603
     }
   }
 }
