@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.126",
-  "published": "2026-12-08",
-  "notes": "Chapters 1 to 8 now have authored main quests from the story (slay the Snuffer, retrieve the apprentice's token and Ysolde's ledger, Grimtooth, the ward-stone shrine, 8 hollow soldiers, the Poisoner, the Abbot), plus the Barrow Bell side quest content; story elites double as quest targets.",
+  "version": "0.1.0-alpha.127",
+  "published": "2026-12-09",
+  "notes": "Playtest fixes: the quest giver speaks only the story and the mission label and task appear as a banner when you take the job; no premise popup on New Game; letters are read aloud by their reader on the next talk; the last floor of Act I's first three dungeons returns to Ashfall; the Manor and Mill interior doors are drawn. Monsters now idle like living things: they rest, shuffle near home and rest again, until they notice you.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.126/ashen-depths-0.1.0-alpha.126-linux-aarch64.tar.gz",
-      "sha256": "9123a1917422a71103ffb3a077677a9196763875278cd3ddc09a56885f3f55c5",
-      "size": 2981279
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.127/ashen-depths-0.1.0-alpha.127-linux-aarch64.tar.gz",
+      "sha256": "3357b1ac25024e1880366dc36a726f7a98a1dad4c8f52e120ab46f10cc2b4289",
+      "size": 3061680
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.126/ashen-depths-0.1.0-alpha.126-linux-x86_64.tar.gz",
-      "sha256": "2ccc141832068ab6f41ec12f03874c344fb0c60b684818fdb10bd3819582f374",
-      "size": 3265024
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.127/ashen-depths-0.1.0-alpha.127-linux-x86_64.tar.gz",
+      "sha256": "f23896e04b82eca64492fad5396ace0f44c71013753ca42dcacfe711700c903c",
+      "size": 3358110
     }
   }
 }
