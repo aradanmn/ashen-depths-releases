@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.129",
+  "version": "0.1.0-alpha.130",
   "published": "2026-12-09",
-  "notes": "Story content: LETTER 1 is read aloud by Old Bram and LETTER 4 by the Well-Keeper on your next talk; the new premise line; mission 2 rewards a rare item; mission 8 is FACE THE ABBOT BENEATH; each of the eight missions has its own authored side quest.",
+  "notes": "The sealed-entrance message names the same quest giver as its prompt (Old Bram, Graeme, Sera ...), not always the Chronicler. Docs: STYLE.md, glossary, ARCHITECTURE.md.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.129/ashen-depths-0.1.0-alpha.129-linux-aarch64.tar.gz",
-      "sha256": "237dcc8ccd63eeba4f3d7aec7da783f26d855cb9e862dac865c8e9d419948b89",
-      "size": 3080459
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.130/ashen-depths-0.1.0-alpha.130-linux-aarch64.tar.gz",
+      "sha256": "79d1ac8fb9796d8bef741191c48448eb208ec2028642d3c8c17e22e9e2cb3223",
+      "size": 3092885
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.129/ashen-depths-0.1.0-alpha.129-linux-x86_64.tar.gz",
-      "sha256": "9622c5a3eead8f7ecbb0661b8ddbc0229876284f5704be6261e15e83693b7cc5",
-      "size": 3384413
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.130/ashen-depths-0.1.0-alpha.130-linux-x86_64.tar.gz",
+      "sha256": "3fdeefe4e84b7cdee6b7670ecf0bea51692cf43dbe4fde37309306558a5ad4f4",
+      "size": 3394157
     }
   }
 }
