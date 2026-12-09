@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.130",
+  "version": "0.1.0-alpha.131",
   "published": "2026-12-09",
-  "notes": "The sealed-entrance message names the same quest giver as its prompt (Old Bram, Graeme, Sera ...), not always the Chronicler. Docs: STYLE.md, glossary, ARCHITECTURE.md.",
+  "notes": "Town talk engine: the mission.N.taken flag, and the town_talk list in story content so every person in Ashfall (residents, the people at the fountain, the fallback givers) can say a repeatable line about your active mission before their service.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.130/ashen-depths-0.1.0-alpha.130-linux-aarch64.tar.gz",
-      "sha256": "79d1ac8fb9796d8bef741191c48448eb208ec2028642d3c8c17e22e9e2cb3223",
-      "size": 3092885
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.131/ashen-depths-0.1.0-alpha.131-linux-aarch64.tar.gz",
+      "sha256": "a2d8015f87b39c217b8994c03a337d0ce8b61c3fa00d2c51119c8b8dfbd69b93",
+      "size": 3104789
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.130/ashen-depths-0.1.0-alpha.130-linux-x86_64.tar.gz",
-      "sha256": "3fdeefe4e84b7cdee6b7670ecf0bea51692cf43dbe4fde37309306558a5ad4f4",
-      "size": 3394157
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.131/ashen-depths-0.1.0-alpha.131-linux-x86_64.tar.gz",
+      "sha256": "2ccb5d0f832e1f68a04c75fa46f4633501bcdba7f9b783d93ea8fb698454dde8",
+      "size": 3408095
     }
   }
 }
