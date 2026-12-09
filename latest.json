@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.127",
+  "version": "0.1.0-alpha.128",
   "published": "2026-12-09",
-  "notes": "Playtest fixes: the quest giver speaks only the story and the mission label and task appear as a banner when you take the job; no premise popup on New Game; letters are read aloud by their reader on the next talk; the last floor of Act I's first three dungeons returns to Ashfall; the Manor and Mill interior doors are drawn. Monsters now idle like living things: they rest, shuffle near home and rest again, until they notice you.",
+  "notes": "Marchmont Manor is now huge: 24 tiles wide and four storeys, drawn in depth bands, seen coming into view and filling the screen up close, fading when you walk behind it; Act I's Ashen Road, Weeping Fields, Manor Grounds, Cinder Row, Bone Quarry and Bone March get a dry, burnt ash look with dead trees and a burnt-hedge avenue to the porch.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.127/ashen-depths-0.1.0-alpha.127-linux-aarch64.tar.gz",
-      "sha256": "3357b1ac25024e1880366dc36a726f7a98a1dad4c8f52e120ab46f10cc2b4289",
-      "size": 3061680
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.128/ashen-depths-0.1.0-alpha.128-linux-aarch64.tar.gz",
+      "sha256": "f5c8a43074dd248c0542e974f73e09ab2cc7e210f2a4fe8c944b0189c21206b6",
+      "size": 3079879
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.127/ashen-depths-0.1.0-alpha.127-linux-x86_64.tar.gz",
-      "sha256": "f23896e04b82eca64492fad5396ace0f44c71013753ca42dcacfe711700c903c",
-      "size": 3358110
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.128/ashen-depths-0.1.0-alpha.128-linux-x86_64.tar.gz",
+      "sha256": "5a176436112e4b1f0034ae320aa40ffdc42709124ccafa4b90ca2b5976bf37a3",
+      "size": 3384613
     }
   }
 }
