@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.128",
+  "version": "0.1.0-alpha.129",
   "published": "2026-12-09",
-  "notes": "Marchmont Manor is now huge: 24 tiles wide and four storeys, drawn in depth bands, seen coming into view and filling the screen up close, fading when you walk behind it; Act I's Ashen Road, Weeping Fields, Manor Grounds, Cinder Row, Bone Quarry and Bone March get a dry, burnt ash look with dead trees and a burnt-hedge avenue to the porch.",
+  "notes": "Story content: LETTER 1 is read aloud by Old Bram and LETTER 4 by the Well-Keeper on your next talk; the new premise line; mission 2 rewards a rare item; mission 8 is FACE THE ABBOT BENEATH; each of the eight missions has its own authored side quest.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.128/ashen-depths-0.1.0-alpha.128-linux-aarch64.tar.gz",
-      "sha256": "f5c8a43074dd248c0542e974f73e09ab2cc7e210f2a4fe8c944b0189c21206b6",
-      "size": 3079879
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.129/ashen-depths-0.1.0-alpha.129-linux-aarch64.tar.gz",
+      "sha256": "237dcc8ccd63eeba4f3d7aec7da783f26d855cb9e862dac865c8e9d419948b89",
+      "size": 3080459
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.128/ashen-depths-0.1.0-alpha.128-linux-x86_64.tar.gz",
-      "sha256": "5a176436112e4b1f0034ae320aa40ffdc42709124ccafa4b90ca2b5976bf37a3",
-      "size": 3384613
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.129/ashen-depths-0.1.0-alpha.129-linux-x86_64.tar.gz",
+      "sha256": "9622c5a3eead8f7ecbb0661b8ddbc0229876284f5704be6261e15e83693b7cc5",
+      "size": 3384413
     }
   }
 }
