@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.132",
+  "version": "0.1.0-alpha.133",
   "published": "2026-12-09",
-  "notes": "Town talk lines: every person in Ashfall (the residents and the people at the fountain) now has things to say about your active mission, 52 entries.",
+  "notes": "Dungeon rooms are laid out when you step through the doorway: the whole room and its walls appear at once in shadow, instead of being drawn tile by tile as you walk. Monsters and props stay hidden until you see them.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.132/ashen-depths-0.1.0-alpha.132-linux-aarch64.tar.gz",
-      "sha256": "0905f008e64eb94862f6d626ee438776b0f6eed3ac819e7ab23c88b04b4a67a3",
-      "size": 3107974
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.133/ashen-depths-0.1.0-alpha.133-linux-aarch64.tar.gz",
+      "sha256": "d035c412a5828b4cb75955c733ae8b47603ec202805b05b66e027ead34a6d895",
+      "size": 3109318
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.132/ashen-depths-0.1.0-alpha.132-linux-x86_64.tar.gz",
-      "sha256": "9f262d90c88ff0924e01c5c6534ce205be5d9a4e2a610d5fcdd02ec0dcd307b3",
-      "size": 3410625
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.133/ashen-depths-0.1.0-alpha.133-linux-x86_64.tar.gz",
+      "sha256": "984d2951eb7f15f1b7c4be6d6c1fe046ef63370e7993be62b6c8e093611eb2fc",
+      "size": 3413905
     }
   }
 }
