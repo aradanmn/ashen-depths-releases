@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.134",
+  "version": "0.1.0-alpha.135",
   "published": "2026-12-10",
-  "notes": "Harder start: a level-1 Warden starts with 55 life and a Pyrebinder with 40 (monster damage unchanged). The Warden now runs on Fury: landed Cleave hits build it, Whirlwind spends it, and old Warden saves get one free respec. Lore names: the ARCANE tree is FORGE; Kindled, of Embers, Stalwart, UNCOMMON. Overworld rules now load from world.json (no map change).",
+  "notes": "New tonight: the new dungeon and ground art (Bone Hold, Catacombs, Gallows Keep, the moor, Thornwood and the ash country) can be switched on in Settings > NEW ART (TILES or ALL, then restart). Early fights are harder: more monsters, no always-on life regeneration, and the Warden gets Second Wind (D-pad down) to turn fury into healing. Side quests are handed back to the person who gave them, people greet you in town, the talk box scrolls at reading pace, people open a small menu, quest marks (! and ?) show who has work for you, and the map is now a see-through overlay (Tab, M or L3). Every region has a waystone. Dungeons now vary their floor count from run to run and some floors have names; the Smuggler's Tunnels can be entered from the Wayrest wagon hatch and left at the other end. Outdoor ground has more variety and no longer shows a checker pattern in the light. Co-op no longer crashes when the host is somewhere this build does not know.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.134/ashen-depths-0.1.0-alpha.134-linux-aarch64.tar.gz",
-      "sha256": "7af2a7a5ce4cb7ae4dc378523647f7b498f0d9c7d22b02af3289b6c1c76b7209",
-      "size": 3194151
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.135/ashen-depths-0.1.0-alpha.135-linux-aarch64.tar.gz",
+      "sha256": "d00ff3b723ecf52d1b627c69bfbe3fcb0c4f619ad23d5b21a0a3f187b0da5fb8",
+      "size": 3353991
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.134/ashen-depths-0.1.0-alpha.134-linux-x86_64.tar.gz",
-      "sha256": "044494a177f5558207e23d9a6ac88f970b11867241b8b93ffe0c5ce108f634ef",
-      "size": 3516600
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.135/ashen-depths-0.1.0-alpha.135-linux-x86_64.tar.gz",
+      "sha256": "873ce802a6f969ba844a1b165e4dff4843409ff34c3ac3bf0a4dd262c9f9924b",
+      "size": 3695017
     }
   }
 }
