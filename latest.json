@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.133",
-  "published": "2026-12-09",
-  "notes": "Dungeon rooms are laid out when you step through the doorway: the whole room and its walls appear at once in shadow, instead of being drawn tile by tile as you walk. Monsters and props stay hidden until you see them.",
+  "version": "0.1.0-alpha.134",
+  "published": "2026-12-10",
+  "notes": "Harder start: a level-1 Warden starts with 55 life and a Pyrebinder with 40 (monster damage unchanged). The Warden now runs on Fury: landed Cleave hits build it, Whirlwind spends it, and old Warden saves get one free respec. Lore names: the ARCANE tree is FORGE; Kindled, of Embers, Stalwart, UNCOMMON. Overworld rules now load from world.json (no map change).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.133/ashen-depths-0.1.0-alpha.133-linux-aarch64.tar.gz",
-      "sha256": "d035c412a5828b4cb75955c733ae8b47603ec202805b05b66e027ead34a6d895",
-      "size": 3109318
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.134/ashen-depths-0.1.0-alpha.134-linux-aarch64.tar.gz",
+      "sha256": "7af2a7a5ce4cb7ae4dc378523647f7b498f0d9c7d22b02af3289b6c1c76b7209",
+      "size": 3194151
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.133/ashen-depths-0.1.0-alpha.133-linux-x86_64.tar.gz",
-      "sha256": "984d2951eb7f15f1b7c4be6d6c1fe046ef63370e7993be62b6c8e093611eb2fc",
-      "size": 3413905
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.134/ashen-depths-0.1.0-alpha.134-linux-x86_64.tar.gz",
+      "sha256": "044494a177f5558207e23d9a6ac88f970b11867241b8b93ffe0c5ce108f634ef",
+      "size": 3516600
     }
   }
 }
