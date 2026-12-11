@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.135",
-  "published": "2026-12-10",
-  "notes": "New tonight: the new dungeon and ground art (Bone Hold, Catacombs, Gallows Keep, the moor, Thornwood and the ash country) can be switched on in Settings > NEW ART (TILES or ALL, then restart). Early fights are harder: more monsters, no always-on life regeneration, and the Warden gets Second Wind (D-pad down) to turn fury into healing. Side quests are handed back to the person who gave them, people greet you in town, the talk box scrolls at reading pace, people open a small menu, quest marks (! and ?) show who has work for you, and the map is now a see-through overlay (Tab, M or L3). Every region has a waystone. Dungeons now vary their floor count from run to run and some floors have names; the Smuggler's Tunnels can be entered from the Wayrest wagon hatch and left at the other end. Outdoor ground has more variety and no longer shows a checker pattern in the light. Co-op no longer crashes when the host is somewhere this build does not know.",
+  "version": "0.1.0-alpha.136",
+  "published": "2026-12-11",
+  "notes": "Gear now wears down with use and the smith Graeme repairs it. Brack the Carter sells sealed packs to gamble on. Potions come in five glass tiers that heal over time, with a four-column belt you drink from on the D-pad (LB is Second Wind, RB the journal). Loot drops work like Diablo II: more junk, rarer finds, boss loot tables and four new legendaries. Gear has strength, dexterity and level requirements, some gear is for one class only, and an item you can't wear yet says CAN'T USE YET. Bosses can drop the Ash of a Relit Hearth, which resets your points. Item names are coloured by rarity, quests give permanent rewards on turn-in, and most gameplay numbers now live in data files.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.135/ashen-depths-0.1.0-alpha.135-linux-aarch64.tar.gz",
-      "sha256": "d00ff3b723ecf52d1b627c69bfbe3fcb0c4f619ad23d5b21a0a3f187b0da5fb8",
-      "size": 3353991
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.136/ashen-depths-0.1.0-alpha.136-linux-aarch64.tar.gz",
+      "sha256": "f54472dfe0ff05f66fe66a0d82dcc650b5a0c0b1974d07ef66db054cd2257173",
+      "size": 3595060
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.135/ashen-depths-0.1.0-alpha.135-linux-x86_64.tar.gz",
-      "sha256": "873ce802a6f969ba844a1b165e4dff4843409ff34c3ac3bf0a4dd262c9f9924b",
-      "size": 3695017
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.136/ashen-depths-0.1.0-alpha.136-linux-x86_64.tar.gz",
+      "sha256": "d3ff3806bb70de55a39f9f0709ecd32194ed47a90a33013d79daad77f34f089d",
+      "size": 3963680
     }
   }
 }
