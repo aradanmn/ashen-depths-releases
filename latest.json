@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.136",
-  "published": "2026-12-11",
-  "notes": "Gear now wears down with use and the smith Graeme repairs it. Brack the Carter sells sealed packs to gamble on. Potions come in five glass tiers that heal over time, with a four-column belt you drink from on the D-pad (LB is Second Wind, RB the journal). Loot drops work like Diablo II: more junk, rarer finds, boss loot tables and four new legendaries. Gear has strength, dexterity and level requirements, some gear is for one class only, and an item you can't wear yet says CAN'T USE YET. Bosses can drop the Ash of a Relit Hearth, which resets your points. Item names are coloured by rarity, quests give permanent rewards on turn-in, and most gameplay numbers now live in data files.",
+  "version": "0.1.0-alpha.137",
+  "published": "2026-12-12",
+  "notes": "Act I systems: the new HUD, town portals with Waystone Shards, fire, poison and Gloam resistances, the stash, hero save slots, the shop and packs, skill trees, and named elites and super-uniques. Local co-op for two: a second player can drop in with their own pad, pick a class, and play with their own corner panel, saves and death. Act I creatures: Moor Wolf packs that circle and flank and fear fire; the Cairnback, which braces, then charges, goes for fire and curls up when hit hard (both can be switched off in the test menu with BEASTS). Carrion crows perch on scarecrows, bone heaps and the new Gallows Heath gibbets and take off as you come near. Named townsfolk have their own figures. In-between screen sizes like 1600x900 now show more of the world instead of cutting off the HUD. The quest tracker has left the HUD; quest updates show on the message line.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.136/ashen-depths-0.1.0-alpha.136-linux-aarch64.tar.gz",
-      "sha256": "f54472dfe0ff05f66fe66a0d82dcc650b5a0c0b1974d07ef66db054cd2257173",
-      "size": 3595060
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.137/ashen-depths-0.1.0-alpha.137-linux-aarch64.tar.gz",
+      "sha256": "97e491596b9e3b62c88e5d08c1f533554060d5f89c7d4fc6a5c7db305ff03246",
+      "size": 4006827
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.136/ashen-depths-0.1.0-alpha.136-linux-x86_64.tar.gz",
-      "sha256": "d3ff3806bb70de55a39f9f0709ecd32194ed47a90a33013d79daad77f34f089d",
-      "size": 3963680
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.137/ashen-depths-0.1.0-alpha.137-linux-x86_64.tar.gz",
+      "sha256": "116d4883d038613b0b26d5f99b34e596a4072a57542f69e88b3c6a1b8785fc4d",
+      "size": 4433050
     }
   }
 }
