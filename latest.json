@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.138",
+  "version": "0.1.0-alpha.139",
   "published": "2026-12-13",
-  "notes": "Test build from the act1-menus branch (PR #144, not merged yet): speech bubbles, new look on by default, map no longer stutters, orb heartbeat, skill descriptions, menu carousel. Known gap: the QUESTS page has no FOUND list or SPEAK TO line yet.",
+  "notes": "Early nightly (Scott's 138a). Since alpha.138: the Steam library art (icon, capsule, header, hero, logo) and steam-grid.sh; the CHARACTER and SKILLS pages split with one UNDO; the life orb's heart-monitor trace, mana bubbles and fury churn; mouse fixes (clicking a reply picks it, clicking a monster attacks it, Shift stands still); Select opens the menus, Start pauses; story items lie on the ground as 3D sprites; Act I dialogue fixes. Not in it: the 64x32 tile test and the Warden/Pyrebinder re-spec (#157).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.138/ashen-depths-0.1.0-alpha.138-linux-aarch64.tar.gz",
-      "sha256": "dbe13ea6e8d63066549e8c970982bd6c778bea8f2e86e88e416784fb908bafed",
-      "size": 4043184
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.139/ashen-depths-0.1.0-alpha.139-linux-aarch64.tar.gz",
+      "sha256": "33695301b3ccd530397a5da15c503692e071c6079934f299af3486395d455900",
+      "size": 4407101
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.138/ashen-depths-0.1.0-alpha.138-linux-x86_64.tar.gz",
-      "sha256": "020609a4ac5e489fef3812cd7d10ed49b6d6aa789c171b8ff807fe2cbeef0445",
-      "size": 4474296
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.139/ashen-depths-0.1.0-alpha.139-linux-x86_64.tar.gz",
+      "sha256": "8a0b8bd94a3dfa189b353c1a01459e7bd3740036916849a434f985f28e4e4bc5",
+      "size": 4851515
     }
   }
 }
