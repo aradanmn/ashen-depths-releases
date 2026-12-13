@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.139",
+  "version": "0.1.0-alpha.140",
   "published": "2026-12-13",
-  "notes": "Early nightly (Scott's 138a). Since alpha.138: the Steam library art (icon, capsule, header, hero, logo) and steam-grid.sh; the CHARACTER and SKILLS pages split with one UNDO; the life orb's heart-monitor trace, mana bubbles and fury churn; mouse fixes (clicking a reply picks it, clicking a monster attacks it, Shift stands still); Select opens the menus, Start pauses; story items lie on the ground as 3D sprites; Act I dialogue fixes. Not in it: the 64x32 tile test and the Warden/Pyrebinder re-spec (#157).",
+  "notes": "The Warden and the Pyrebinder now follow the new rules book: all their built skills have the final numbers. Iron Skin and Fortitude now also count the class's own armour and life, Rally raises every kind of damage you deal (weapon, fire, spells and burning ground), and war shouts last longer as they rank up. On a controller, Select now opens the menus and Start pauses; RB no longer opens anything in play. The Steam shortcut now gets a proper Ashen Depths icon.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.139/ashen-depths-0.1.0-alpha.139-linux-aarch64.tar.gz",
-      "sha256": "33695301b3ccd530397a5da15c503692e071c6079934f299af3486395d455900",
-      "size": 4407101
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.140/ashen-depths-0.1.0-alpha.140-linux-aarch64.tar.gz",
+      "sha256": "4125df15dd7d6ee3d35726410c0196e5d92eeb212e4a35141a473f6e0425e11b",
+      "size": 4420509
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.139/ashen-depths-0.1.0-alpha.139-linux-x86_64.tar.gz",
-      "sha256": "8a0b8bd94a3dfa189b353c1a01459e7bd3740036916849a434f985f28e4e4bc5",
-      "size": 4851515
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.140/ashen-depths-0.1.0-alpha.140-linux-x86_64.tar.gz",
+      "sha256": "8d1eed74d63d530615ee5db973689b10615101d1ffca7e4199a5052378d08793",
+      "size": 4866502
     }
   }
 }
