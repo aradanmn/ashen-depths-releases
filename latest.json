@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.137",
-  "published": "2026-12-12",
-  "notes": "Act I systems: the new HUD, town portals with Waystone Shards, fire, poison and Gloam resistances, the stash, hero save slots, the shop and packs, skill trees, and named elites and super-uniques. Local co-op for two: a second player can drop in with their own pad, pick a class, and play with their own corner panel, saves and death. Act I creatures: Moor Wolf packs that circle and flank and fear fire; the Cairnback, which braces, then charges, goes for fire and curls up when hit hard (both can be switched off in the test menu with BEASTS). Carrion crows perch on scarecrows, bone heaps and the new Gallows Heath gibbets and take off as you come near. Named townsfolk have their own figures. In-between screen sizes like 1600x900 now show more of the world instead of cutting off the HUD. The quest tracker has left the HUD; quest updates show on the message line.",
+  "version": "0.1.0-alpha.138",
+  "published": "2026-12-13",
+  "notes": "Test build from the act1-menus branch (PR #144, not merged yet): speech bubbles, new look on by default, map no longer stutters, orb heartbeat, skill descriptions, menu carousel. Known gap: the QUESTS page has no FOUND list or SPEAK TO line yet.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.137/ashen-depths-0.1.0-alpha.137-linux-aarch64.tar.gz",
-      "sha256": "97e491596b9e3b62c88e5d08c1f533554060d5f89c7d4fc6a5c7db305ff03246",
-      "size": 4006827
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.138/ashen-depths-0.1.0-alpha.138-linux-aarch64.tar.gz",
+      "sha256": "dbe13ea6e8d63066549e8c970982bd6c778bea8f2e86e88e416784fb908bafed",
+      "size": 4043184
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.137/ashen-depths-0.1.0-alpha.137-linux-x86_64.tar.gz",
-      "sha256": "116d4883d038613b0b26d5f99b34e596a4072a57542f69e88b3c6a1b8785fc4d",
-      "size": 4433050
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.138/ashen-depths-0.1.0-alpha.138-linux-x86_64.tar.gz",
+      "sha256": "020609a4ac5e489fef3812cd7d10ed49b6d6aa789c171b8ff807fe2cbeef0445",
+      "size": 4474296
     }
   }
 }
