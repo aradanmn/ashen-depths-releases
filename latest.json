@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.141",
-  "published": "2026-12-14",
-  "notes": "Four-player local co-op: up to four heroes on one screen, each with their own controller, corner panel and seat colour; drop in and out from the pause menu. A party wipe tells every hero where their gear lies. Act I pace: monsters follow the new level curve, the belt refills in town, and mouse clicks on replies and monsters now land where you click (hold Shift to stand and attack). World variety: dungeons are laid out as clusters of rooms, monsters carry their act's names and level-band colours, and roads read clearly on moor, thornwood and ash. Fixes: boss stairs stay open when you come back, gear left on a floor is never stranded in rock, and the bot no longer walks to loot it cannot carry.",
+  "version": "0.1.0-alpha.142",
+  "published": "2026-12-15",
+  "notes": "Co-op fixes for Thursday's 4-player test. Clicking a hero to walk now works, and hero select and hero delete (hold to confirm) behave. The co-op camera, floor and pause menu are fixed. Gold is no longer lost when a guest leaves or a hero dies. The couch player strip shows each hero's corner panel, the boss bar now shows the boss's name, and the minimap follows the whole party. Bosses now wake with their own line from the story (Grimtooth: 'GRIMTOOTH WAKES IN THE BONE HOLD.'). The performance log now also records hardware details for tuning.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.141/ashen-depths-0.1.0-alpha.141-linux-aarch64.tar.gz",
-      "sha256": "c2f5ea017cf6d869084494437f4026a003b014a295cd6afab8675eeaaeb68388",
-      "size": 4648250
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.142/ashen-depths-0.1.0-alpha.142-linux-aarch64.tar.gz",
+      "sha256": "64b76bd8d7a505a58aef948e7664f6a8a42e9ba23ded4d809a042c62ae427d05",
+      "size": 4736069
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.141/ashen-depths-0.1.0-alpha.141-linux-x86_64.tar.gz",
-      "sha256": "6a1c8bcc8a347cfe51b562b0f0884c24ab56d7fa87f0c230af15af8be99e32bf",
-      "size": 5109648
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.142/ashen-depths-0.1.0-alpha.142-linux-x86_64.tar.gz",
+      "sha256": "55871ba52283b9ea9bfa01412c6d993d4c7a1a03f04f225d048ee879ece310fc",
+      "size": 5204094
     }
   }
 }
