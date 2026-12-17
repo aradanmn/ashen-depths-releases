@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.142",
-  "published": "2026-12-15",
-  "notes": "Co-op fixes for Thursday's 4-player test. Clicking a hero to walk now works, and hero select and hero delete (hold to confirm) behave. The co-op camera, floor and pause menu are fixed. Gold is no longer lost when a guest leaves or a hero dies. The couch player strip shows each hero's corner panel, the boss bar now shows the boss's name, and the minimap follows the whole party. Bosses now wake with their own line from the story (Grimtooth: 'GRIMTOOTH WAKES IN THE BONE HOLD.'). The performance log now also records hardware details for tuning.",
+  "version": "0.1.0-alpha.144",
+  "published": "2026-12-17",
+  "notes": "Mouse click-walk fixes: clicking the black void past the map edge now walks you to the nearest floor tile instead of walking in place forever, and a click-walk that stops making headway now stops. Your hero only takes the straight line when their whole body fits along it, so clicked walks no longer snag on corners. IMPORTANT: this build is signed with a new update key. Copies installed before alpha.144 cannot update to it on their own; install alpha.144 once by hand, and updates work as before after that.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.142/ashen-depths-0.1.0-alpha.142-linux-aarch64.tar.gz",
-      "sha256": "64b76bd8d7a505a58aef948e7664f6a8a42e9ba23ded4d809a042c62ae427d05",
-      "size": 4736069
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.144/ashen-depths-0.1.0-alpha.144-linux-aarch64.tar.gz",
+      "sha256": "eced4e606f498fba2803ffc4d73b818078826a190fd052cfd54e6e9570466581",
+      "size": 4736868
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.142/ashen-depths-0.1.0-alpha.142-linux-x86_64.tar.gz",
-      "sha256": "55871ba52283b9ea9bfa01412c6d993d4c7a1a03f04f225d048ee879ece310fc",
-      "size": 5204094
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.144/ashen-depths-0.1.0-alpha.144-linux-x86_64.tar.gz",
+      "sha256": "337fd007d6402cffb08fba79a7c1ff00019817d2b80988a4d7d26789a448148a",
+      "size": 5206838
     }
   }
 }
