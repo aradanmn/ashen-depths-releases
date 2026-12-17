@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.144",
+  "version": "0.1.0-alpha.145",
   "published": "2026-12-17",
-  "notes": "Mouse click-walk fixes: clicking the black void past the map edge now walks you to the nearest floor tile instead of walking in place forever, and a click-walk that stops making headway now stops. Your hero only takes the straight line when their whole body fits along it, so clicked walks no longer snag on corners. IMPORTANT: this build is signed with a new update key. Copies installed before alpha.144 cannot update to it on their own; install alpha.144 once by hand, and updates work as before after that.",
+  "notes": "Town folk can now start their own conversations, not only the Chronicler. Locked doors and gates read a short line in the world's voice when you walk up to them. A story choice can hand you a journal item, and lines that name you now use your hero's name. In couch co-op the minimap is see-through so it no longer hides the floor, with water and marsh shown faintly. Fixes for the test tools behind the scenes.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.144/ashen-depths-0.1.0-alpha.144-linux-aarch64.tar.gz",
-      "sha256": "eced4e606f498fba2803ffc4d73b818078826a190fd052cfd54e6e9570466581",
-      "size": 4736868
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.145/ashen-depths-0.1.0-alpha.145-linux-aarch64.tar.gz",
+      "sha256": "5e8344a287b6502024e5fb0204a0eda28c945460ff6e8bcccdb184187b52ff84",
+      "size": 4742080
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.144/ashen-depths-0.1.0-alpha.144-linux-x86_64.tar.gz",
-      "sha256": "337fd007d6402cffb08fba79a7c1ff00019817d2b80988a4d7d26789a448148a",
-      "size": 5206838
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.145/ashen-depths-0.1.0-alpha.145-linux-x86_64.tar.gz",
+      "sha256": "3e889aa917129a76e195538804117c4963de75722c4130d139d58d8e2ba50d76",
+      "size": 5215365
     }
   }
 }
