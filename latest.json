@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.145",
-  "published": "2026-12-17",
-  "notes": "Town folk can now start their own conversations, not only the Chronicler. Locked doors and gates read a short line in the world's voice when you walk up to them. A story choice can hand you a journal item, and lines that name you now use your hero's name. In couch co-op the minimap is see-through so it no longer hides the floor, with water and marsh shown faintly. Fixes for the test tools behind the scenes.",
+  "version": "0.1.0-alpha.146",
+  "published": "2026-12-18",
+  "notes": "Dying heroes and monsters now always fall facing the camera instead of in the way they were last facing. Four fallen figures and the Snuffer's pole are no longer cut off at the edge of the picture. New in the TEST MENU: TILES 32x16 / 64x32 (applies at the next start) draws the ground, walls and props with twice the detail while every figure stays as it is. With ART 2X on, the four hand-drawn Act I heroes and the first hand-drawn Act I monsters appear (still test art).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.145/ashen-depths-0.1.0-alpha.145-linux-aarch64.tar.gz",
-      "sha256": "5e8344a287b6502024e5fb0204a0eda28c945460ff6e8bcccdb184187b52ff84",
-      "size": 4742080
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.146/ashen-depths-0.1.0-alpha.146-linux-aarch64.tar.gz",
+      "sha256": "5745cafd435f55cf03d3be9210995f81472f4d1c28188181e7a8c5c76803960d",
+      "size": 4958322
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.145/ashen-depths-0.1.0-alpha.145-linux-x86_64.tar.gz",
-      "sha256": "3e889aa917129a76e195538804117c4963de75722c4130d139d58d8e2ba50d76",
-      "size": 5215365
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.146/ashen-depths-0.1.0-alpha.146-linux-x86_64.tar.gz",
+      "sha256": "ae25b0a08a685fe97dae84e2112d65c8f179f33e1adae63bfede883b904ca817",
+      "size": 5375154
     }
   }
 }
