@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.147",
+  "version": "0.1.0-alpha.148",
   "published": "2026-12-19",
-  "notes": "Ashfall's people and the dungeon folk speak more, and heroes call out when they die. The Lantern has its new look in the town square. A new game now opens with a short intro. The big map holds still while it's open, and it's a quarter smaller. The 64x32 tile view shows the art lead's own drawn floors and walls, plus water, marsh and stairs, and the water and marsh have had a second pass. With ART 2X on, the male Warden and male Pyrebinder fall with hand-drawn deaths.",
+  "notes": "The act map's roads now run between places: one road from where you come in, through every region, to each dungeon door and settlement, with branches joining it. Monsters land their blows more often, and a pack no longer drops two at a time, because their health varies and they step in one after another. Early fights are harder; tell us how it feels. Walking back into Ashfall puts you at the gate, not the wayshrine, and leaving puts you where the road comes in. Coming out of a door or portal walks you a few steps clear. Beyond Ashfall's edge you now see the town (stand-in art for now).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.147/ashen-depths-0.1.0-alpha.147-linux-aarch64.tar.gz",
-      "sha256": "be316372ed0f3515dc74e48cb8c2025bdaf804559b60b95f0b8528c245f8f1a5",
-      "size": 5007694
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.148/ashen-depths-0.1.0-alpha.148-linux-aarch64.tar.gz",
+      "sha256": "6668e065b377233ad9fddddaf09cfeeccd43c2ffe6311bbd6e5082108159c4e3",
+      "size": 5055005
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.147/ashen-depths-0.1.0-alpha.147-linux-x86_64.tar.gz",
-      "sha256": "b33c689be7ccf9f6f91a3fdfc14a2115888c135dcdcbb306aaeb74636700f6f1",
-      "size": 5433593
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.148/ashen-depths-0.1.0-alpha.148-linux-x86_64.tar.gz",
+      "sha256": "e9b3417cc84446ec2b2339f0148661e56663dcb10df154c695b3bc987b1d229e",
+      "size": 5488588
     }
   }
 }
