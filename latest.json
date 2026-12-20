@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.149",
+  "version": "0.1.0-alpha.150",
   "published": "2026-12-20",
-  "notes": "Act I's regions now get harder as you go, with monster level, XP and loot following each region. Spare potions stack in the bag, and you can take potions off the belt from the inventory. Dungeons show their names instead of 'Act I, Mission 1'. A dungeon's last floor no longer sends you to Ashfall: a broken waystone there takes you back to the entrance, and one-floor dungeons have none. Monsters no longer blink out at wall corners, and you can see ones coming at you out to the range at which they notice you. Speech boxes keep one size and close when you walk away. Mouse clicks work on more screens and no longer leave the hero walking on the spot. The game uses much less graphics memory, saves in the background, and returns to visited areas faster. Note: a save from this build opened in an older build reads each potion stack as one potion.",
+  "notes": "Dungeons now have doors: some doorways are closed and you push them open by walking into them, and monsters can open them too. Monsters that notice you now pause for a moment before they charge, and if they lose you for a while they calm down and go back to what they were doing. You can drop items from your bag, and monsters that get scattered regroup before coming back at you. Ashfall's buildings are redrawn, and Act I gains extra lore and scenes. Elite and rare monster names now show in full, and hero select shows play time and how far each hero is through the game. In co-op, the minimap moves to the top centre from three heroes up, the skill bar marks skills you can learn or unlock later, and new heroes who join get their own name. Ground now fills in past the edge of the act map instead of black.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.149/ashen-depths-0.1.0-alpha.149-linux-aarch64.tar.gz",
-      "sha256": "fae5730c931d00c4ff90b84e0bb25a8049ec3cb6b38a9577f59627bb9931b7aa",
-      "size": 5192805
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.150/ashen-depths-0.1.0-alpha.150-linux-aarch64.tar.gz",
+      "sha256": "bc2c5988af63d33b41b807df360af5ad54aca229e5920b1a997a527b775141af",
+      "size": 5285306
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.149/ashen-depths-0.1.0-alpha.149-linux-x86_64.tar.gz",
-      "sha256": "97157d3c388520e2175fe7cdbc041dfd2113037085653f671d3d34ea0e506742",
-      "size": 5623020
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.150/ashen-depths-0.1.0-alpha.150-linux-x86_64.tar.gz",
+      "sha256": "a2cf1906a496ced08d52417b5efcc29cac0e28f3809302b39ae3152712b9e197",
+      "size": 5722043
     }
   }
 }
