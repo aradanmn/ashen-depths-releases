@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.151",
-  "published": "2026-12-21",
-  "notes": "Shut doors now show in their own brown colour on the minimap and the map, so a corridor that ends at a shut door no longer looks like a dead end: walk into it to open it. Gallows Keep, the Bone Hold and other areas that were silent now have music. Monsters on a quest and monsters attacking a point you defend no longer give up and wander off. The broken waystone at the end of a dungeon is redrawn, and Ashfall's town has a second art pass.",
+  "version": "0.1.0-alpha.152",
+  "published": "2026-12-22",
+  "notes": "Act I gets more of its story and fights. Ysolde's opening can start anywhere in her talk, follows your class and names your hero, after a new intro and class greetings. Ashfall and the March road gain people with new lines (Tam, the Carter, Mim, Jem, Old Nettle, the Watch-Captain), and Grimtooth and the Abbot Beneath speak lines picked by what has happened, with death barks for the named elites. A side quest can now wait for you to return to the person who gave it, and the tracker says RETURN TO on that quest's own row. Gear can roll +N to a skill (weapons, armour and rings; the starting sword and staff carry your class's first skill), shown on the skill tooltip and a WORN line on the Character page; broken items give no ranks. Inventory and Character tabs now show one DAMAGE figure, what a swing really deals (fire pools included). Monsters you have engaged stay visible while you have a clear line to them, and only nearby groups regroup. Drawn monsters' health bars and names sit at their real height, and the approved dungeon doorways are drawn in the dungeons. A sound that fails to load is now named in the log.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.151/ashen-depths-0.1.0-alpha.151-linux-aarch64.tar.gz",
-      "sha256": "a18e4d1889987e79f980ac9ae024f6d426b36bbe71cef7f46e2db51dfe4d5006",
-      "size": 5295041
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.152/ashen-depths-0.1.0-alpha.152-linux-aarch64.tar.gz",
+      "sha256": "aa020fd55121f132452dcb87896120786bf18594019bcc168cb84ad9deb11c6c",
+      "size": 5610630
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.151/ashen-depths-0.1.0-alpha.151-linux-x86_64.tar.gz",
-      "sha256": "7b98e550cb7567874dc9e454bc3e30ee5e15d3ba360c4eb177775af4b8268ab1",
-      "size": 5730096
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.152/ashen-depths-0.1.0-alpha.152-linux-x86_64.tar.gz",
+      "sha256": "7d83aff7e1bddfeec08d7a69b0909183db3e9bfb63490aa6ff44a2afc0190a31",
+      "size": 6129675
     }
   }
 }
