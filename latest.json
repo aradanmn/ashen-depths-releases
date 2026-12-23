@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.153",
-  "published": "2026-12-22",
-  "notes": "New Act I dialogue and placement from the story team (PR #389): Ysolde's opening now names your hero and gives a line for your class, the Snuffer has class-specific lines, Old Bram takes the jailer's keys as a hand-in, Wat stands at Graeme's forge once he is home, and side quest givers now stand where their quests happen. Small boss script text updates. Behind the scenes, builds now run through a memory-guarded build queue (PR #393), and Ashfall and Act I dungeon music plans are approved (PR #386).",
+  "version": "0.1.0-alpha.154",
+  "published": "2026-12-23",
+  "notes": "The Pyrebinder's free click is now a staff strike with its own swing animation, replacing the free ember. Damage now comes in more types than fire, including mixed damage and bleeds that tick over time. Grimtooth has his own approved boss music and motif. Under the hood: groundwork for three more classes (not playable yet), a new hate resource and fury from dodging, class-aware saves, and co-op protocol 17, so every player in a co-op game needs this version. Dev builds also gain a viewer for sounds, movies, monsters and figures.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.153/ashen-depths-0.1.0-alpha.153-linux-aarch64.tar.gz",
-      "sha256": "ecbe3c7eb871222f3e584dd97a9268ea785198d63e565bc80e35d2638ff9f63b",
-      "size": 5610135
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.154/ashen-depths-0.1.0-alpha.154-linux-aarch64.tar.gz",
+      "sha256": "db60a06d776956f749a2bfa204c0c3f29c92757d0d91e6e2f43b9509d0e1ac73",
+      "size": 5641941
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.153/ashen-depths-0.1.0-alpha.153-linux-x86_64.tar.gz",
-      "sha256": "7a6385d303e6e926a6351a28738746d0cccbd59b4b6f808683a48b2bdbc39028",
-      "size": 6129965
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.154/ashen-depths-0.1.0-alpha.154-linux-x86_64.tar.gz",
+      "sha256": "5d3b28a60bdde4eca5bf1917080b8acb77a7ac1705a96eea9a0d8a68f2578935",
+      "size": 6170333
     }
   }
 }
