@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.155",
+  "version": "0.1.0-alpha.156",
   "published": "2026-12-24",
-  "notes": "Art update: the approved art from the art lead's big batch is now in the game files: new hero and monster figures (the Warden, both Pyrebinders, skeletons, zombie, Moor Wolf, Dusk Bat and more), the sideways deaths, the Ashfall hub's new buildings and backdrop, the edge filler past the map edge and the skill effects. Note for testers: the new hand-drawn figures show only with TEST MENU > ART 2X on (restart after switching); making them the default is the next engine change. Sounds are unchanged in this build.",
+  "notes": "The game now plays only approved sounds: the old synthesised sounds are gone and seven approved Act I music cues plus the beacon fire loop play through the new OGG loader. The approved hand-drawn figures and 2x art are on by default. A dev console replaces the old TEST MENU. A new hero starts with no skill point (the first comes at level 2), and story characters hidden until a story flag appear once it flips. Ysolde offers Save / Ask / Leave on every talk after the first. Act I story text updated from Scott's story review (Graeme, Jem, the field-hand and other lines). Particle effects are in as an off-by-default proof (ASHEN_VFX). PRs #418, #421, #423, #424, #402.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.155/ashen-depths-0.1.0-alpha.155-linux-aarch64.tar.gz",
-      "sha256": "65256c51f3e6004931c2e04d0604b7dbf383dc68da8e3ea5b2923ea07e764478",
-      "size": 6213716
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.156/ashen-depths-0.1.0-alpha.156-linux-aarch64.tar.gz",
+      "sha256": "bcfadd26d6c5fdecfcb7718baa61fa9740432474978d0d43f3322a22a7b84353",
+      "size": 13684122
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.155/ashen-depths-0.1.0-alpha.155-linux-x86_64.tar.gz",
-      "sha256": "9806470cc72ebb14f359606e10b74350781c5695885c276ba1cf6dda15ff59a0",
-      "size": 6818033
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.156/ashen-depths-0.1.0-alpha.156-linux-x86_64.tar.gz",
+      "sha256": "a2fb867e9e80c352df5d5c57f883bef2b334c7cd10d2e4f572df63fc06003e4e",
+      "size": 14303421
     }
   }
 }
