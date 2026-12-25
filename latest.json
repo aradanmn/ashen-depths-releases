@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.156",
-  "published": "2026-12-24",
-  "notes": "The game now plays only approved sounds: the old synthesised sounds are gone and seven approved Act I music cues plus the beacon fire loop play through the new OGG loader. The approved hand-drawn figures and 2x art are on by default. A dev console replaces the old TEST MENU. A new hero starts with no skill point (the first comes at level 2), and story characters hidden until a story flag appear once it flips. Ysolde offers Save / Ask / Leave on every talk after the first. Act I story text updated from Scott's story review (Graeme, Jem, the field-hand and other lines). Particle effects are in as an off-by-default proof (ASHEN_VFX). PRs #418, #421, #423, #424, #402.",
+  "version": "0.1.0-alpha.157",
+  "published": "2026-12-25",
+  "notes": "Every approved asset that missed alpha.156. Art: the approved Act I art batch (the Lantern, the trees, figure deaths, Jem's new look, the sky). The 14 characters that had no approved drawing yet (the Warden, the Healer, the Vendor, the Elder and others) now show art's plain grey stand-in instead of the old figure, until their own drawings are approved. Sound: seven more approved Act I sounds now play: the intro music, the settlement and Bone Hold music, the boss-down, mission-done and named-foe stingers, and the beacon fire at Ashfall's beacon. Also in: particle versions of Smoke Bomb, Fire Bolt and Bleed tuned to the approved drawn looks; these stay behind the experimental particle switch (off by default) for now.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.156/ashen-depths-0.1.0-alpha.156-linux-aarch64.tar.gz",
-      "sha256": "bcfadd26d6c5fdecfcb7718baa61fa9740432474978d0d43f3322a22a7b84353",
-      "size": 13684122
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.157/ashen-depths-0.1.0-alpha.157-linux-aarch64.tar.gz",
+      "sha256": "d51a919e3825435a13140eca06318d365ad0ecb96a84b436e6f01ab845a6142e",
+      "size": 16917782
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.156/ashen-depths-0.1.0-alpha.156-linux-x86_64.tar.gz",
-      "sha256": "a2fb867e9e80c352df5d5c57f883bef2b334c7cd10d2e4f572df63fc06003e4e",
-      "size": 14303421
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.157/ashen-depths-0.1.0-alpha.157-linux-x86_64.tar.gz",
+      "sha256": "c3007cab3e4327315c7d5944b95c6778b93f6d4be5884f471f5b57c9389e0696",
+      "size": 17540903
     }
   }
 }
