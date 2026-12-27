@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.158",
-  "published": "2026-12-25",
-  "notes": "Cael now waits in the raided farmstead's yard on the Ashen Road, with raiders there to clear, and taking his quest brings more of them in from out of sight. Ashfall's Lantern no longer lights by itself when mission 1 ends: Bram gives you the Spark from his vault and you relight the Lantern yourself, with a new stinger. Approved Act I art is on: the drawn farmstead, the Ashen Road's ironstone walls, dead thorn, road-hearths and waystone shadow, and the offering barrel in the Ashfall Catacombs. Tamsin and the Carter stand in Wicksford's cart-yard and the Bone Quarry has its tithe-camp. Packed monsters push apart by their own size and no longer shove each other into walls. Fixes: a portal just outside town no longer loops you back (for every hero in co-op), and the menus take one step per stick push, with up and down walking the class list on NEW GAME. Co-op note: protocol 19, so this build cannot join alpha.157. Particles, region looks and Grimtooth's phases stay off by default (PR #427).",
+  "version": "0.1.0-alpha.159",
+  "published": "2026-12-27",
+  "notes": "Ashfall's Lantern has its new look, and the Gloam now shows in the intro. Ashfall has its approved background sound, Cael gets his own stinger at the raided farmstead, and the title music now winds down and breathes before it repeats. Cael's bond now grows at the farmstead instead of being reset. New monster drawings (Barrow-Walker, Bone Archer, Skeleton Knight, Slow Dead, Moor Wolf, Dusk Bat, Raving Wretch, Roadside Bandit) and Grimtooth's fight looks are in the build but stay off until they are approved.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.158/ashen-depths-0.1.0-alpha.158-linux-aarch64.tar.gz",
-      "sha256": "fb6b9a3db8ab929c307ce8a74a3f2038db26a815481193efc243fd3a33fa737c",
-      "size": 17104027
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.159/ashen-depths-0.1.0-alpha.159-linux-aarch64.tar.gz",
+      "sha256": "d384b4b49c4cbd5f4e025457d6ba522b511f39985d09ff590a9a095555ac5756",
+      "size": 18126376
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.158/ashen-depths-0.1.0-alpha.158-linux-x86_64.tar.gz",
-      "sha256": "cb6cd45812f4e1f28f9f5937b09042eaa8efc5b82a8897eb27c4454bc021711e",
-      "size": 17740878
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.159/ashen-depths-0.1.0-alpha.159-linux-x86_64.tar.gz",
+      "sha256": "7198f747f07f1aa5e9d2a10f700da6ad4c549078aa7b4a5085b84103a821d40e",
+      "size": 18764930
     }
   }
 }
