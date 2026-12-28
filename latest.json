@@ -1,18 +1,23 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.160",
-  "published": "2026-12-27",
-  "notes": "Act I sounds more alive: Cael's stinger plays the first time you talk with him at the farmstead, with the music dipping under it; the farmstead shutter, Graeme's anvil by the smithy and the catacombs' falling stones play as place sounds; opening an iron cellars door has its own sound; a monster family's death plays its fall sound; music and ambience now fade smoothly between areas. A blended band now joins the Weeping Fields and the Manor Grounds, with region ground patches; the Weeping Fields, Gallows Heath and the Bone March gain set pieces (a field corner, a gibbet row, broken carts); the Gloam no longer spawns at the crown waystone; story people are no longer hidden behind houses; Cael and the wounded watchman appear in Gallows Keep; Ashfall's Lantern and its relight are redrawn (behind art's switches). Grimtooth's hall, throne and fight looks are built but still switched off.",
+  "version": "0.1.0-alpha.161",
+  "published": "2026-12-28",
+  "notes": "Talks now page by whole lines with no leftover line: tap shows the next page, hold types faster. The item card grows to show every line, and health regen reads PER SEC. New sounds play in the game: the Risen's fall, the crypt's stones, the cellars' iron door and Graeme's anvil. New art is on: corner webs and webbed furniture in the dungeons, the Hollow Throne floor, the earth doorways, the Act I trees and Ashen Road pieces at native size, and the Dusk Bat's six-frame fall. Windows is now built on our own build PC. No macOS build tonight. Testers: day and night can be tried with ASHEN_SKY=1 (off by default).",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.160/ashen-depths-0.1.0-alpha.160-linux-aarch64.tar.gz",
-      "sha256": "83f4d9a4f9ad46263385a7a68f02c3e8a8ef0f2384a2a0278101aabdbc7d4b2b",
-      "size": 18340881
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.161/ashen-depths-0.1.0-alpha.161-linux-aarch64.tar.gz",
+      "sha256": "222978f19ffa07618a2596755c99433f45429d94b33eb89295a788439a26dff2",
+      "size": 18483166
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.160/ashen-depths-0.1.0-alpha.160-linux-x86_64.tar.gz",
-      "sha256": "bfe9b850ac9fd4949ed2fa51160b2e999920b5565f8caa21e88830351b70d8eb",
-      "size": 18993059
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.161/ashen-depths-0.1.0-alpha.161-linux-x86_64.tar.gz",
+      "sha256": "aff94114c790c79a35efc6774696d6ffa3bd68c63a432cb9880b5091b6c2e940",
+      "size": 19147026
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.161/ashen-depths-0.1.0-alpha.161-windows-x86_64.zip",
+      "sha256": "833ac7a2b029a8eed2730c3ce325eccc0555a35e9e6dcddc478a00a375b4b164",
+      "size": 18904082
     }
   }
 }
