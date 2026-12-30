@@ -1,28 +1,23 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.162",
-  "published": "2026-12-29",
-  "notes": "Stats now matter twice: Dexterity, Vitality and Energy each gain a second job with derived traits and affixes, and the Warden and Pyrebinder tie into them; the character sheet explains what each stat does. Combat telemetry is now written to the play log (casts, potions, fights, kills, deaths) to guide balance. New sounds: the Warden's blow, Fire Bolt's throw and burst with level by distance, contact blows only when a strike lands or is blocked, and the farmstead's shutter knocking in short groups. Dusk lights: lamp posts and the hub's windows light up at night, and Act I regions get their own looks and ground patches. The town's backdrop is drawn ahead on a thread to cut the stall when entering town. Grimtooth's fight gets his hall, four looks, bare throne and call. Console: god mode holds through a lethal blow and 'go' takes part of a name. macOS builds return to the release.",
+  "version": "0.1.0-alpha.163",
+  "published": "2026-12-30",
+  "notes": "Three new classes are playable: the Cinderhand, the Lanternkeep and the Hollow, each with its level-1 kit, hero figure and panel colours. Coffins, weapon racks and bookshelves are now containers you can open, a random set each run, drawn opened once looted; a riser may climb out beside a coffin. Some gear is found unidentified: read a Scroll of Names or pay Ysolde to name it. Wicksford's dark Lantern tower stands on its market square, the Bone Quarry pit has its strata and scree, the Bone Hold's mouth sits in open ground and its walls show loose pieces. Ashfall's ambient bed comes in three parts with the fountain and fire louder up close, the sky takes the hour's haze and every co-op player sees the host's hour, and new sounds play for the coffin, the rack and identifying. The co-op corner HUD shows the dash, and the play log records every state change.",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.162/ashen-depths-0.1.0-alpha.162-linux-aarch64.tar.gz",
-      "sha256": "ee86c77d11c36212969aeb36359bac97578e80844a232809f3bd5d4c2f785a22",
-      "size": 18762523
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.163/ashen-depths-0.1.0-alpha.163-linux-aarch64.tar.gz",
+      "sha256": "73e1ebac1ba44ef7a4ba64abe46d27f316ffeae98401295e2093371f1493d568",
+      "size": 20246807
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.162/ashen-depths-0.1.0-alpha.162-linux-x86_64.tar.gz",
-      "sha256": "851ef6a9ddd354436348da1498df5cfe57242c49c37d080ceb89c13be819ef81",
-      "size": 19440525
-    },
-    "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.162/ashen-depths-0.1.0-alpha.162-macos-universal.zip",
-      "sha256": "68b86adc3925c9de031248aa81b4087fc2b8518eab2d4c9aa8ad6b4b90e70011",
-      "size": 39237438
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.163/ashen-depths-0.1.0-alpha.163-linux-x86_64.tar.gz",
+      "sha256": "7fd245e1f1dda9b792f58b487f094d1698a2b1c6b4a34f96e5905d7fb4d1fd72",
+      "size": 20945458
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.162/ashen-depths-0.1.0-alpha.162-windows-x86_64.zip",
-      "sha256": "fd4fd5f55e3b2ed4d881549b35d03c88ea93ee44c18d691ab74fde6875ec7a3f",
-      "size": 19191612
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.163/ashen-depths-0.1.0-alpha.163-windows-x86_64.zip",
+      "sha256": "fc294638ebe7e6eaa1a87f9dd9d0a81ee8e64495857c00ba6ec7f6b8d20a57be",
+      "size": 20689029
     }
   }
 }
