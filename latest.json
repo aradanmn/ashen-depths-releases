@@ -1,23 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.163",
-  "published": "2026-12-30",
-  "notes": "Three new classes are playable: the Cinderhand, the Lanternkeep and the Hollow, each with its level-1 kit, hero figure and panel colours. Coffins, weapon racks and bookshelves are now containers you can open, a random set each run, drawn opened once looted; a riser may climb out beside a coffin. Some gear is found unidentified: read a Scroll of Names or pay Ysolde to name it. Wicksford's dark Lantern tower stands on its market square, the Bone Quarry pit has its strata and scree, the Bone Hold's mouth sits in open ground and its walls show loose pieces. Ashfall's ambient bed comes in three parts with the fountain and fire louder up close, the sky takes the hour's haze and every co-op player sees the host's hour, and new sounds play for the coffin, the rack and identifying. The co-op corner HUD shows the dash, and the play log records every state change.",
+  "version": "0.1.0-alpha.164",
+  "published": "2026-12-31",
+  "notes": "Dying now drops everything you carry, your whole backpack too, and you take it all back in order from your corpse (TAKE BACK YOUR THINGS); anything that no longer fits stays in the pile. The Cinderhand gets its level-6 and level-12 skills (Flurry, Smoke Bomb, Evade, Hamstring, Tripwire, Backstab) and 6% base dodge; fury and hate classes now start with life potions instead of mana. Skill tooltips show NOW/NEXT figures that move with every point, and Second Wind's tooltip explains how fury feeds its heal. Act I gains landmarks: a derrick on the Bone Quarry pit's rim with rubble on the pit floor, and a ring of skull stakes round the Bone Hold's mouth. The bag draws the Scroll of Names and the unknown-item badge, five new UI icons are on, Ashfall's four buildings bake correctly under the day/night sky, and a hitch when walking across Act I is fixed. Lore: the new classes are playable on the class pages and ten dialogue choices now fit the reply bubble. Co-op: a partner joining with a saved hero keeps their seat. (PRs #491, #489, #494, #493, #500, #496)",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.163/ashen-depths-0.1.0-alpha.163-linux-aarch64.tar.gz",
-      "sha256": "73e1ebac1ba44ef7a4ba64abe46d27f316ffeae98401295e2093371f1493d568",
-      "size": 20246807
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.164/ashen-depths-0.1.0-alpha.164-linux-aarch64.tar.gz",
+      "sha256": "001282c3c695e426e10434e546ad31e78c4140b5d630a037aabfcb9a102df971",
+      "size": 20313891
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.163/ashen-depths-0.1.0-alpha.163-linux-x86_64.tar.gz",
-      "sha256": "7fd245e1f1dda9b792f58b487f094d1698a2b1c6b4a34f96e5905d7fb4d1fd72",
-      "size": 20945458
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.164/ashen-depths-0.1.0-alpha.164-linux-x86_64.tar.gz",
+      "sha256": "12fb57a85c6f83c97afec563ef87b9e6b963893fd662b59e63ec779f3af0705c",
+      "size": 21010732
+    },
+    "macos-universal": {
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.164/ashen-depths-0.1.0-alpha.164-macos-universal.zip",
+      "sha256": "5dfc5a8beb8bd51ae077cd48e51ec0b942ecf1fea7caa6237806edee1d0e0f51",
+      "size": 42314403
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.163/ashen-depths-0.1.0-alpha.163-windows-x86_64.zip",
-      "sha256": "fc294638ebe7e6eaa1a87f9dd9d0a81ee8e64495857c00ba6ec7f6b8d20a57be",
-      "size": 20689029
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.164/ashen-depths-0.1.0-alpha.164-windows-x86_64.zip",
+      "sha256": "6b08b83aadd5c1f3caa31c2fa28a572700b9d98cbeae696b3712eb81663d8b95",
+      "size": 20746841
     }
   }
 }
