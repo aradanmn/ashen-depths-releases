@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.164",
-  "published": "2026-12-31",
-  "notes": "Dying now drops everything you carry, your whole backpack too, and you take it all back in order from your corpse (TAKE BACK YOUR THINGS); anything that no longer fits stays in the pile. The Cinderhand gets its level-6 and level-12 skills (Flurry, Smoke Bomb, Evade, Hamstring, Tripwire, Backstab) and 6% base dodge; fury and hate classes now start with life potions instead of mana. Skill tooltips show NOW/NEXT figures that move with every point, and Second Wind's tooltip explains how fury feeds its heal. Act I gains landmarks: a derrick on the Bone Quarry pit's rim with rubble on the pit floor, and a ring of skull stakes round the Bone Hold's mouth. The bag draws the Scroll of Names and the unknown-item badge, five new UI icons are on, Ashfall's four buildings bake correctly under the day/night sky, and a hitch when walking across Act I is fixed. Lore: the new classes are playable on the class pages and ten dialogue choices now fit the reply bubble. Co-op: a partner joining with a saved hero keeps their seat. (PRs #491, #489, #494, #493, #500, #496)",
+  "version": "0.1.0-alpha.165",
+  "published": "2027-01-01",
+  "notes": "North is now the top of the screen: the minimaps are turned like the play view, with every co-op hero marked (past the rim when off the map). Act I has a sky and weather: ash fall, dawn fog wisps and grit drift over all explored ground (ASHEN_SKY=0 turns the sky off). The Cinderhand's approved Spike Trap, Smoke Bomb and Tripwire and the Pyrebinder's approved skill effects now draw in play, and a Cinderhand trap plays its sound when it actually springs. New approved sounds: the Bone Hold's bones, the fleshy Risen's blow and fall, coins on picking up gold, the dropped weapon, the scroll, the Cinderhand's daggers, and louder Warden blows and Fire Bolt. Art: the Snuffer's and Old Noose's six-frame deaths, derrick v4, the ransacked shelf v2 and dark window panes by day are on; Act I gains cairns, a standing stone, barrow mounds and a shrine on the act map. Fixes: changing area ends a click-walk, so a held button no longer walks you off; belt and shop icons are centred by size. (PRs #502, #503, #508, #510)",
   "assets": {
     "linux-aarch64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.164/ashen-depths-0.1.0-alpha.164-linux-aarch64.tar.gz",
-      "sha256": "001282c3c695e426e10434e546ad31e78c4140b5d630a037aabfcb9a102df971",
-      "size": 20313891
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.165/ashen-depths-0.1.0-alpha.165-linux-aarch64.tar.gz",
+      "sha256": "004ac7215558a56c7f11a4c909432f853bd461502ea4fe9a1469a791da61fbe8",
+      "size": 20508539
     },
     "linux-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.164/ashen-depths-0.1.0-alpha.164-linux-x86_64.tar.gz",
-      "sha256": "12fb57a85c6f83c97afec563ef87b9e6b963893fd662b59e63ec779f3af0705c",
-      "size": 21010732
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.165/ashen-depths-0.1.0-alpha.165-linux-x86_64.tar.gz",
+      "sha256": "47ccab8784a3488295242c5376f63b68cce9a115a8186c7b6798bbd533e610c3",
+      "size": 21209577
     },
     "macos-universal": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.164/ashen-depths-0.1.0-alpha.164-macos-universal.zip",
-      "sha256": "5dfc5a8beb8bd51ae077cd48e51ec0b942ecf1fea7caa6237806edee1d0e0f51",
-      "size": 42314403
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.165/ashen-depths-0.1.0-alpha.165-macos-universal.zip",
+      "sha256": "090c5bfbdd85a0b096a14e5855bb92e0c7c6fa50c3b989fded37b1acfe727f5f",
+      "size": 42701746
     },
     "windows-x86_64": {
-      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.164/ashen-depths-0.1.0-alpha.164-windows-x86_64.zip",
-      "sha256": "6b08b83aadd5c1f3caa31c2fa28a572700b9d98cbeae696b3712eb81663d8b95",
-      "size": 20746841
+      "url": "https://github.com/aradanmn/ashen-depths-releases/releases/download/v0.1.0-alpha.165/ashen-depths-0.1.0-alpha.165-windows-x86_64.zip",
+      "sha256": "197432fd991a65410ba749dd0a4b12055f2a51c8f038111131114adddcaa1a21",
+      "size": 20946610
     }
   }
 }
